@@ -4,6 +4,212 @@
 const glflSocialFeed = [
 
 
+{
+    id: "2026-12-02-vance-responds-to-evan",
+    likes: 412,
+    reposts: 121,
+    reporter: "Marcus Vance",
+    handle: "@MVanceGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "leaguenews",
+    time: "Dec 2, 3:58 PM",
+    text: "@EvanMercer, I literally called Cedar Rapids the team playing the most convincing championship-caliber football in the league. Please read past the number next to your team's name."
+},
+	
+	{
+    id: "2026-12-02-evan-mercer-ranking-disrespect",
+	quotePost: "2026-12-02-vance-week12-power-rankings",
+    likes: 386,
+    reposts: 104,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+     profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 2, 3:42 PM",
+    text: "We beat No. 2 last week. We beat No. 1 this week. We're 9-3. We swept Milwaukee. And we're THIRD. What exactly do we need to do? Beat the 2012 Wildcats in a time machine?"
+},
+	
+{
+    id: "2026-12-02-gallagher-defends-power-index",
+    likes: 293,
+    reposts: 76,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 2, 3:25 PM",
+    text: "Incredible. Milwaukee loses three straight and stays No. 1. I have decided that Marcus Vance is the greatest statistical mind of our generation. No further questions."
+},
+{
+    id: "2026-12-02-ramirez-blood-pressure",
+    likes: 517,
+    reposts: 142,
+    reporter: "Alex Ramirez",
+    handle: "@RamirezReports",
+    bureau: "Tucson",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ThH3PAkEHFaDfZNXIZEnmO11Wnv51V_Ql96Moino6w&s=10",
+    category: "leaguenews",
+    time: "Dec 2, 3:31 PM",
+    text: "Second in the Power Rankings. Ninth in the standings. First in my blood pressure rankings."
+},
+{
+    id: "2026-12-02-reed-tucson-warning",
+    likes: 344,
+    reposts: 93,
+    reporter: "Marcus Reed",
+    handle: "@MarcusReed",
+    bureau: "Chicago",
+	profile: "https://framerusercontent.com/images/pEA9rY2OIaROXKmBnWYoeIk2PRQ.jpg?width=1365&height=2048",
+    category: "leaguenews",
+    time: "Dec 2, 3:20 PM",
+    text: "Chicago is averaging 228.52 points over the last three weeks. Eighth in the Power Rankings. That's fine. Keep the receipts. We'll be seeing No. 2 this weekend. #ChicagoSlaughter"
+},
+{
+    id: "2026-12-02-maddox-first-place-reminder",
+    likes: 309,
+    reposts: 88,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    category: "leaguenews",
+    time: "Dec 2, 3:08 PM",
+    text: "Northern Arizona is fourth. Vegas is fifth. Tucson is second. Anyway, greetings from FIRST PLACE in the Superior Division."
+},
+{
+    id: "2026-12-02-callahan-defending-champions",
+    likes: 267,
+    reposts: 69,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://image.cnbcfm.com/api/v1/image/108077742-1734548168837-CNBC_headshots-2229_v2.jpg?v=1734548826&w=800&h=600&ffmt=webp",
+    category: "leaguenews",
+    time: "Dec 2, 3:00 PM",
+    text: "Three straight wins. Just beat Miami by nearly 40. Only 26 Power Score points behind them. But please, continue discussing Milwaukee and Tucson. The defending champions are perfectly comfortable being ignored. #Brawlers"
+},
+	
+	
+	{
+    id: "2026-12-02-vance-week12-power-rankings",
+    likes: 428,
+    reposts: 117,
+    reporter: "Marcus Vance",
+    handle: "@MVanceGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "article",
+    time: "Dec 2, 2:00 PM",
+    text: "Yes, I've seen the standings. Yes, Milwaukee is still No. 1. Yes, Tucson is still No. 2. No, I haven't lost my mind. The formula measures twelve weeks of football. My eyes are watching December. And right now, those two things are telling very different stories. #GLFL",
+    link: "../pages/Weekly/PowerRankings/2026-12-02-Week12-PowerRankings.html",
+    linkText: "Read the Week 12 Power Rankings"
+},
+	
+	
+	{
+    id: "2026-12-02-maddox-vegas-first-place",
+    likes: 209,
+    reposts: 56,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    category: "leaguenews",
+    time: "Dec 2, 1:00 PM",
+    text: "Remember when Vegas was 0-4 and everyone was preparing the obituary? The Knight Hawks are now in FIRST PLACE. I'd like to thank the rest of the Superior Division for its generous cooperation. #KnightHawks"
+},
+	
+	{
+    id: "2026-12-02-ramirez-tucson-crisis",
+    likes: 264,
+    reposts: 73,
+    reporter: "Alex Ramirez",
+    handle: "@RamirezReports",
+    bureau: "Tucson",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ThH3PAkEHFaDfZNXIZEnmO11Wnv51V_Ql96Moino6w&s=10",
+    category: "leaguenews",
+    time: "Dec 2, 12:45 PM",
+    text: "Mahomes. Gibbs. Henry. St. Brown. Chase. Rice. Read those names again. Now look at the standings. NINTH PLACE. A 39% playoff chance. If Tucson misses the postseason with this roster, we're going to have some very uncomfortable conversations this offseason. #SugarSkulls"
+},
+	
+	
+	{
+    id: "2026-12-02-reed-chicago-playoff-push",
+    likes: 287,
+    reposts: 81,
+    reporter: "Marcus Reed",
+    handle: "@MarcusReed",
+    bureau: "Chicago",
+	profile: "https://framerusercontent.com/images/pEA9rY2OIaROXKmBnWYoeIk2PRQ.jpg?width=1365&height=2048",
+    category: "leaguenews",
+    time: "Dec 2, 12:30 PM",
+    text: "1-5 to 6-6. Three straight wins. 685.55 points over the last three weeks. Seventh place. A 61% playoff probability. I've spent years complaining about this franchise, but Darrien Clay deserves his flowers right now. FINISH THE JOB. #ChicagoSlaughter"
+},
+	
+	{
+    id: "2026-12-02-mercer-erie-sweep",
+	quotePost: "2026-12-02-gallagher-saquon-injury",
+    likes: 241,
+    reposts: 67,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 2, 12:15 PM",
+    text: "Three straight wins against Milwaukee. First season sweep since 2019. Nine wins. First place in the Erie Division. At some point, Milwaukee fans are going to have to stop explaining why they lost and start acknowledging who beat them. #Titans"
+},
+	
+	
+	{
+    id: "2026-12-02-gallagher-saquon-injury",
+    likes: 176,
+    reposts: 38,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 2, 12:02 PM",
+    text: "Before Julian Mercer starts planning his victory parade, Saquon Barkley left in the FIRST QUARTER and scored 0.7 points. Milwaukee lost by 15.85. Give me a healthy Saquon and let's have this conversation again. Credit to Cedar Rapids, but spare me the victory lap."
+},
+	
+	
+	{
+    id: "2026-12-02-mercer-milwaukee-receipts",
+    quotePost: "2026-11-25-week12-preview",
+    likes: 218,
+    reposts: 54,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
+    category: "leaguenews",
+    time: "Dec 2, 11:45 AM",
+    text: "For those keeping receipts, yes, Milwaukee was the only projected favorite I picked against in my Thanksgiving preview. Cedar Rapids 223.25, Milwaukee 207.40. I hope everyone enjoyed their Thanksgiving. I certainly did. #GLFL"
+},
+	
+	
+	{
+    id: "2026-12-02-calloway-week12-recap",
+    likes: 463,
+    reposts: 138,
+    reporter: "Ethan Calloway",
+    handle: "@ECallowayGLFL",
+    bureau: "GLFL National",
+	profile: "https://wsvn.com/wp-content/uploads/sites/2/2019/01/ETHAN-CALLOWAY_506.png",
+    category: "article",
+    time: "Dec 2, 11:30 AM",
+    text: "Chicago went from 1-5 to a playoff position. Vegas went from 0-4 to first place. Tucson owns the single-game scoring record and is somehow NINTH. Cedar Rapids swept Milwaukee. Boston spoiled Miami's historic weekend. Two weeks remain, four playoff spots are available, and absolutely nothing feels guaranteed. Welcome to December football. #GLFL",
+    link: "../pages/Weekly/WeeklyRecap/2026-12-02-Week12-Recap.html",
+    linkText: "Read the Week 12 Recap"
+},
+	
+	
+	
 	{
     id: "2026-11-25-week12-preview",
 	quotePost: "2026-11-26-mercer-week12-preview",
@@ -105,7 +311,7 @@ const glflSocialFeed = [
     likes: 342,
     reposts: 91,
     reporter: "Marcus Vance",
-    handle: "@MVancegGLFL",
+    handle: "@MVanceGLFL",
     bureau: "GLFL National",
 	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
     category: "article",
@@ -201,7 +407,7 @@ const glflSocialFeed = [
     likes: 341,
     reposts: 82,
     reporter: "Marcus Vance",
-    handle: "@MVancegGLFL",
+    handle: "@MVanceGLFL",
     bureau: "GLFL National",
 	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
     category: "trade",
