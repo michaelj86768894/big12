@@ -4,7 +4,137 @@
 const glflSocialFeed = [
 
 
+
 {
+    id: "2026-12-03-mercer-responds-to-tommy",
+	quotePost: "2026-12-03-gallagher-mercer-approval",
+    likes: 489,
+    reposts: 137,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 3, 6:12 PM",
+    text: "Tommy, you're playing a 4-8 team and favored by 55 points. Please don't make this weird."
+},
+	
+{
+    id: "2026-12-03-gallagher-mercer-approval",
+    likes: 248,
+    reposts: 51,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 3, 6:08 PM",
+    text: "Julian Mercer has picked Milwaukee this week. Glad to see our national coverage has returned to its usual high journalistic standards."
+},
+	
+	{
+    id: "2026-12-03-thompson-cedar-rapids-warning",
+    likes: 186,
+    reposts: 42,
+    reporter: "Derek Thompson",
+    handle: "@DerekSeesIt",
+    bureau: "Philadelphia",
+	profile: "https://pbs.twimg.com/profile_images/2093501497673674753/OrmD5Wp3_400x400.jpg",
+    category: "leaguenews",
+    time: "Dec 3, 5:25 PM",
+    text: "Philadelphia has won four straight against Cedar Rapids. Brian Simmons is coaching his 200th career game. The Titans are expecting a division championship celebration. Anybody else getting the feeling we're about to ruin someone's weekend?"
+},
+{
+    id: "2026-12-03-evan-mercer-still-bitter",
+    likes: 362,
+    reposts: 97,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+	profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 3, 4:40 PM",
+    text: "Win this weekend and we're division champions with ten wins. I look forward to finding out which five-win team @MVanceGLFL ranks ahead of us next Wednesday."
+},
+{
+    id: "2026-12-03-ramirez-scoring-paradox",
+    likes: 427,
+    reposts: 113,
+    reporter: "Alex Ramirez",
+    handle: "@RamirezReports",
+    bureau: "Tucson",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ThH3PAkEHFaDfZNXIZEnmO11Wnv51V_Ql96Moino6w&s=10",
+    category: "leaguenews",
+    time: "Dec 3, 4:05 PM",
+    text: "We could break the all-time scoring average record and miss the playoffs. I don't even have a joke for that. That's just a genuinely upsetting sentence."
+},
+{
+    id: "2026-12-03-reed-see-you-sunday",
+    likes: 312,
+    reposts: 78,
+    reporter: "Marcus Reed",
+    handle: "@MarcusReed",
+    bureau: "Chicago",
+	profile: "https://framerusercontent.com/images/pEA9rY2OIaROXKmBnWYoeIk2PRQ.jpg?width=1365&height=2048",
+    category: "leaguenews",
+    time: "Dec 3, 3:20 PM",
+    text: "Tucson is favored. Tucson is ranked second. Tucson has six offensive stars. Wonderful. Chicago has won five of its last six. See you Sunday."
+},
+{
+    id: "2026-12-03-bennett-scoring-record",
+    likes: 159,
+    reposts: 32,
+    reporter: "Sarah Bennett",
+    handle: "@SBennettStats",
+    bureau: "Los Angeles",
+	profile: "https://hokiesports.com/imgproxy/7YSS24G0tvfpJ2KDgJ628aQcktjIhgzbMr0oqggwuLo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjUvMTAvMDIvcklMeTJ4Wnh5QjkySlNtbXdhQ1FNeUlyVHYyeHBZNzVZbFh5dEtoZy5wbmc.png",
+    category: "leaguenews",
+    time: "Dec 3, 2:45 PM",
+    text: "Three teams are threatening the scoring record Los Angeles established last season. One of them is our opponent this week. Strange watching everyone chase a record that we set while we're fighting just to stay mathematically alive."
+},
+{
+    id: "2026-12-03-russo-richard-head-history",
+    likes: 203,
+    reposts: 47,
+    reporter: "Frank Russo",
+    handle: "@RussoRemembers",
+    bureau: "Miami",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_fH3GzqWsFn3OfIYcxIS0VA8WAgieiZjEO0VMpk8T-u5wakhMS9mfylnS&s=10",
+    category: "leaguenews",
+    time: "Dec 3, 2:00 PM",
+    text: "Richard Head was in charge when Miami won ten games in 2019. He's one win away from doing it again. After everything this franchise went through last season, I hope our fans appreciate what they're watching."
+},
+{
+    id: "2026-12-03-deluca-brooklyn-projections",
+    likes: 391,
+    reposts: 102,
+    reporter: "Tony DeLuca",
+    handle: "@TonyTakes",
+    bureau: "Brooklyn",
+	profile: "https://www.retireguide.com/wp-content/uploads/anthony_deluca-scaled.jpg",
+    category: "leaguenews",
+    time: "Dec 3, 1:15 PM",
+    text: "Vegas is favored by 58.4 points. Finally, a projection that accurately reflects how I feel about spending another Sunday watching Brooklyn football."
+},
+	
+	
+	{
+    id: "2026-12-03-mercer-week13-preview",
+    likes: 387,
+    reposts: 109,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "article",
+    time: "Dec 3, 1:00 PM",
+    text: "Two weeks. Four playoff spots. Three division championships. Three teams chasing the single-season scoring record. Two GM career milestones. And a Tucson-Chicago matchup that could define both franchises' seasons. December football has arrived. Oh, and Milwaukee fans: you'll like my pick this week. #GLFL",
+    link: "../pages/Weekly/WeeklyPreview/2026-12-03-Week13-Preview.html",
+    linkText: "Read the Week 13 Preview"
+},
+	
+	
+	{
     id: "2026-12-02-vance-responds-to-evan",
     likes: 412,
     reposts: 121,
@@ -25,7 +155,7 @@ const glflSocialFeed = [
     reporter: "Evan Mercer",
     handle: "@EvanMercer",
     bureau: "Cedar Rapids",
-     profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
     category: "leaguenews",
     time: "Dec 2, 3:42 PM",
     text: "We beat No. 2 last week. We beat No. 1 this week. We're 9-3. We swept Milwaukee. And we're THIRD. What exactly do we need to do? Beat the 2012 Wildcats in a time machine?"
@@ -270,7 +400,7 @@ const glflSocialFeed = [
 	profile: "PROFILE",
     category: "rumor",
     time: "Nov 8, 6:22 PM",
-    text: "EXCUSE ME??? ? We start 3-0, trade JSN and McBride to Vegas, watch them win FOUR STRAIGHT while we fall apart, and NOW we're sending JAHMYR GIBBS TO YOUR DAD'S TEAM?! Mason, this is the GLFL, not a family business!!! ? Somebody check if Milwaukee is paying Tucson child support at this point. #SaveTheSugarSkulls",
+    text: "EXCUSE ME??? ? We start 3-0, trade JSN and McBride to Vegas, watch them win FOUR STRAIGHT while we fall apart, and NOW we're sending JAHMYR GIBBS TO YOUR DAD'S TEAM?! Mason, this is the GLFL, not a family business!!! Somebody check if Milwaukee is paying Tucson child support at this point. #SaveTheSugarSkulls",
 },
 
 	
