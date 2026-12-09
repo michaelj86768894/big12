@@ -5,7 +5,155 @@ const glflSocialFeed = [
 
 
 	
+
 {
+    id: "2026-12-09-evan-erie-first-row",
+    quotePost: "2026-12-09-gallagher-first-row",
+    likes: 984,
+    reposts: 251,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "article",
+    time: "Dec 9, 4:10 PM",
+    text: "Tommy, I would recommend reading the Erie Division standings. Particularly the first row."
+},
+
+	
+	
+	{
+    id: "2026-12-09-gallagher-first-row",
+    quotePost: "2026-12-09-vance-week13-power-rankings",
+    likes: 563,
+    reposts: 112,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "article",
+    time: "Dec 9, 4:08 PM",
+    text: "Excellent article, Marcus. Particularly enjoyed the first row of the table. Haven't read the rest."
+},
+	
+	
+	
+	{
+    id: "2026-12-09-titans-fan-excel",
+    quotePost: "2026-12-09-vance-arithmetic",
+    likes: 426,
+    reposts: 89,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSog4n-8IUHhsRhVAAltrd-9oTpNGFjrELY-D1nTYmmBcGcNu6THvWcCo&s=10",
+    category: "article",
+    time: "Dec 9, 3:12 PM",
+    text: "We have a division championship, ten wins and a grown man fighting Excel on our behalf. What a time to be a Titans fan."
+},
+	
+	
+{
+    id: "2026-12-09-vance-arithmetic",
+    quotePost: "2026-12-09-evan-third-again",
+    likes: 1146,
+    reposts: 307,
+    reporter: "Marcus Vance",
+    handle: "@MVancegGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "article",
+    time: "Dec 9, 3:06 PM",
+    text: "Milwaukee gained 832.7 points. Tucson gained 836.4. Cedar Rapids gained 829.8. I have provided the numbers, the formula, and an entire section explaining the result. At this point, your disagreement is with arithmetic."
+},
+	
+	
+{
+    id: "2026-12-09-evan-third-again",
+    quotePost: "2026-12-09-vance-week13-power-rankings",
+    likes: 812,
+    reposts: 194,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "article",
+    time: "Dec 9, 3:03 PM",
+    text: "HE CONGRATULATED US ON REMAINING THIRD. THAT IS LITERALLY HOW HE OPENED THE ARTICLE. I cannot believe this man gets paid to do this."
+},
+	
+	
+	
+	{
+    id: "2026-12-09-blizzard-fan-experiment",
+    quotePost: "2026-12-09-vance-week13-power-rankings",
+    likes: 746,
+    reposts: 186,
+    reporter: "Blizzard Fan 4 Life",
+    handle: "@BlizzardNumber1Fan",
+    profile: "https://images.naturelovegift.com/wp-content/uploads/2025/07/15072203/2025-Green-Bay-Blizzard-x-Dairy-Night-Special-Hoodie-InspirDG-1.jpg",
+    category: "article",
+    time: "Dec 9, 2:36 PM",
+    text: "SECOND IN THE POWER RANKINGS. SIX WINS. NOT IN THE PLAYOFFS. Being a Tucson fan is a psychological experiment and I would like to withdraw my consent."
+},
+	
+	
+	
+{
+    id: "2026-12-09-whitaker-overlooked",
+    likes: 387,
+    reposts: 74,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "article",
+    time: "Dec 9, 2:20 PM",
+    text: "Cleveland jumps from ninth to sixth, clinches the playoffs and overtakes Miami. Meanwhile, the entire GLFL media ecosystem is arguing about Cedar Rapids being third. Some things never change."
+},
+{
+    id: "2026-12-09-inferno-fan-banner",
+    quotePost: "2026-12-09-vance-week13-power-rankings",
+    likes: 298,
+    reposts: 56,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
+    category: "article",
+    time: "Dec 9, 2:06 PM",
+    text: "Apparently Cleveland is better than us by 4.5 imaginary points. Anyway, does anybody know when our division championship banner arrives?"
+},
+{
+    id: "2026-12-09-reed-final-sunday",
+    likes: 314,
+    reposts: 67,
+    reporter: "Marcus Reed",
+    handle: "@MarcusReed",
+    bureau: "Chicago",
+	profile: "https://framerusercontent.com/images/pEA9rY2OIaROXKmBnWYoeIk2PRQ.jpg?width=1365&height=2048",
+    category: "article",
+    time: "Dec 9, 2:03 PM",
+    text: "Chicago is 154 power points away from sixth place and one bad Sunday away from the offseason. I am significantly more concerned about the second number."
+},
+	
+	
+	
+	{
+    id: "2026-12-09-vance-week13-power-rankings",
+    likes: 687,
+    reposts: 183,
+    reporter: "Marcus Vance",
+    handle: "@MVancegGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "article",
+    time: "Dec 9, 2:00 PM",
+    text: "The Week 13 Power Rankings are here. Milwaukee remains No. 1. Tucson remains No. 2. Cedar Rapids remains No. 3. Cleveland jumps THREE spots and overtakes Miami by 4.5 points. The standings are not the Power Rankings. I anticipate a very calm and reasonable response from a certain Cedar Rapids beat writer. #GLFL",
+    link: "../pages/Weekly/PowerRankings/2026-12-09-Week13-PowerRankings.html",
+    linkText: "View the Week 13 Power Rankings"
+},
+	
+	
+	{
     id: "2026-12-08-vance-spreadsheet-response",
     quotePost: "2026-12-08-evan-division-champs",
     likes: 891,
@@ -16,7 +164,7 @@ const glflSocialFeed = [
 	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
     category: "leaguenews",
     time: "Dec 8, 10:30 PM",
-    text: "Congratulations on the division championship, Evan. I hope someday you find something that brings you as much happiness as being upset about my spreadsheet."
+    text: "Congratulations on the division championship, Evan. I hope someday you find something that brings you as much happiness as being upset about my spreadsheet. Power Rankings drop tomorrow, you probs wont wanna miss it."
 },
 	
 	
