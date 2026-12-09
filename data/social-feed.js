@@ -4,8 +4,192 @@
 const glflSocialFeed = [
 
 
+	
+{
+    id: "2026-12-08-vance-spreadsheet-response",
+    quotePost: "2026-12-08-evan-division-champs",
+    likes: 891,
+    reposts: 236,
+    reporter: "Marcus Vance",
+    handle: "@MVanceGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "leaguenews",
+    time: "Dec 8, 10:30 PM",
+    text: "Congratulations on the division championship, Evan. I hope someday you find something that brings you as much happiness as being upset about my spreadsheet."
+},
+	
+	
+	
+{
+    id: "2026-12-08-titans-fan-spreadsheet",
+    quotePost: "2026-12-08-evan-division-champs",
+    likes: 317,
+    reposts: 72,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSog4n-8IUHhsRhVAAltrd-9oTpNGFjrELY-D1nTYmmBcGcNu6THvWcCo&s=10",
+    category: "leaguenews",
+    time: "Dec 8, 10:09 PM",
+    text: "Our beat writer is arguing with a man who does multiplication for a living. I love this league."
+},
+	
+	
+	{
+    id: "2026-12-08-evan-division-champs",
+    likes: 584,
+    reposts: 142,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 8, 9:04 PM",
+    text: "TEN WINS. ERIE DIVISION CHAMPIONS. THREE STRAIGHT 200-POINT GAMES. Swept Milwaukee. Beat Tucson. Highest scoring team this week. Marcus Vance, I eagerly await your next spreadsheet."
+},
+
+	
+	{
+    id: "2026-12-08-gallagher-123-wins",
+    likes: 476,
+    reposts: 108,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 8, 8:12 PM",
+    text: "123 wins. More than ANY franchise in GLFL history. And we took the record directly from the team we were tied with. You couldn't write a better script. Congratulations to Cedar Rapids on their little division thing, though."
+},
+{
+    id: "2026-12-08-bennett-december-heartbreak",
+    likes: 392,
+    reposts: 87,
+    reporter: "Sarah Bennett",
+    handle: "@SBennettStats",
+    bureau: "Los Angeles",
+	profile: "https://hokiesports.com/imgproxy/7YSS24G0tvfpJ2KDgJ628aQcktjIhgzbMr0oqggwuLo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjUvMTAvMDIvcklMeTJ4Wnh5QjkySlNtbXdhQ1FNeUlyVHYyeHBZNzVZbFh5dEtoZy5wbmc.png",
+    category: "leaguenews",
+    time: "Dec 8, 7:35 PM",
+    text: "Lost our playoff streak. Lost our share of the all-time wins record. Probably losing our scoring record next week. December has been unnecessarily thorough."
+},
 
 {
+    id: "2026-12-08-blizzard-fan-meltdown-postponed",
+    likes: 683,
+    reposts: 159,
+    reporter: "Blizzard Fan 4 Life",
+    handle: "@BlizzardNumber1Fan",
+    profile: "https://images.naturelovegift.com/wp-content/uploads/2025/07/15072203/2025-Green-Bay-Blizzard-x-Dairy-Night-Special-Hoodie-InspirDG-1.jpg",
+    category: "leaguenews",
+    time: "Dec 8, 7:24 PM",
+    text: "JAHMYR GIBBS IS STILL HERE. JA'MARR CHASE REMEMBERED HOW TO PLAY FOOTBALL. WE ARE NOT ELIMINATED. I have canceled my previously scheduled offseason meltdown. It has been rescheduled for next Monday, pending results."
+},
+{
+    id: "2026-12-08-reed-chicago-heartbreak",
+    likes: 428,
+    reposts: 96,
+    reporter: "Marcus Reed",
+    handle: "@MarcusReed",
+    bureau: "Chicago",
+	profile: "https://framerusercontent.com/images/pEA9rY2OIaROXKmBnWYoeIk2PRQ.jpg?width=1365&height=2048",
+    category: "leaguenews",
+    time: "Dec 8, 6:27 PM",
+    text: "Three weeks of averaging 228 points and we drop 146 in the biggest game of the season. I have covered this franchise long enough to know better than to experience happiness prematurely."
+},
+{
+    id: "2026-12-08-russo-miami-division",
+    likes: 341,
+    reposts: 69,
+    reporter: "Frank Russo",
+    handle: "@RussoRemembers",
+    bureau: "Miami",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_fH3GzqWsFn3OfIYcxIS0VA8WAgieiZjEO0VMpk8T-u5wakhMS9mfylnS&s=10",
+    category: "leaguenews",
+    time: "Dec 8, 5:40 PM",
+    text: "From 3-11 to division champions. Richard Head deserves his flowers. I don't care how we clinched it. This franchise has waited four years for another division title."
+},
+{
+    id: "2026-12-08-inferno-nation-banner",
+    likes: 287,
+    reposts: 54,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
+    category: "leaguenews",
+    time: "Dec 8, 5:33 PM",
+    text: "WE WON THE DIVISION! Please do not ask me about today's score. Please do not ask me about last week's score either. Tonight is about the banner."
+},
+{
+    id: "2026-12-08-whitaker-cleveland-clinched",
+    likes: 265,
+    reposts: 61,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "leaguenews",
+    time: "Dec 8, 4:36 PM",
+    text: "Eight wins. Playoff berth secured. Best season of Josh Thurmer's tenure. Four straight victories over Miami. Cleveland might be the quietest success story of the 2026 season."
+},
+
+{
+    id: "2026-12-08-maddox-vegas-survives",
+    likes: 377,
+    reposts: 81,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    category: "leaguenews",
+    time: "Dec 8, 3:42 PM",
+    text: "We were favored by 58 and beat a one-win team by seven. No further questions. Please direct your attention to the Superior Division standings."
+},
+{
+    id: "2026-12-08-thompson-simmons-200",
+    likes: 184,
+    reposts: 33,
+    reporter: "Derek Thompson",
+    handle: "@DerekSeesIt",
+    bureau: "Philadelphia",
+	profile: "https://pbs.twimg.com/profile_images/2093501497673674753/OrmD5Wp3_400x400.jpg",
+    category: "leaguenews",
+    time: "Dec 8, 2:45 PM",
+    text: "200 career games for Brian Simmons deserves recognition, even on a difficult night. The playoffs aren't happening this year, but if our alternating playoff appearance tradition holds, I'll see everyone in the postseason next December."
+},
+{
+    id: "2026-12-08-deluca-brooklyn-remembers",
+    likes: 591,
+    reposts: 143,
+    reporter: "Tony DeLuca",
+    handle: "@TonyTakes",
+    bureau: "Brooklyn",
+	profile: "https://www.retireguide.com/wp-content/uploads/anthony_deluca-scaled.jpg",
+    category: "leaguenews",
+    time: "Dec 8, 1:48 PM",
+    text: "Brooklyn almost ruined Vegas' season today. Unfortunately, we remembered who we were just in time."
+},
+	
+	
+
+{
+    id: "2026-12-08-calloway-week13-recap",
+    likes: 612,
+    reposts: 174,
+    reporter: "Ethan Calloway",
+    handle: "@ECallowayGLFL",
+    bureau: "GLFL National",
+	profile: "https://wsvn.com/wp-content/uploads/sites/2/2019/01/ETHAN-CALLOWAY_506.png",
+    category: "article",
+    time: "Dec 8, 1:00 PM",
+    text: "Cedar Rapids and Miami are DIVISION CHAMPIONS. Cleveland is IN. Milwaukee becomes the winningest franchise in GLFL history by defeating the franchise it was tied with. Tucson survives. Philadelphia and Los Angeles are OUT. Five teams. Three playoff spots. One week remaining. #GLFL",
+    link: "../pages/Weekly/WeeklyRecap/2026-12-08-Week13-Recap.html",
+    linkText: "Read the Week 13 Recap"
+},
+	
+	
+	
+	{
     id: "2026-12-03-mercer-responds-to-tommy",
 	quotePost: "2026-12-03-gallagher-mercer-approval",
     likes: 489,
@@ -347,7 +531,7 @@ const glflSocialFeed = [
     reposts: 3,
     reporter: "All Things MKE",
     handle: "@MustangsFan",
-	profile: "PROFILE",
+	profile: "https://milwaukeerecord.com/wp-content/uploads/2020/08/mustangsuni.jpg",
     category: "article",
     time: "Nov 26, 12:58 PM",
     text: "Buddy went with ESPN projections on every game EXCEPT MILWAUKEE, do you even watch the games? @OldTakesExposed, #bookmark this",
@@ -382,7 +566,7 @@ const glflSocialFeed = [
     reposts: 47,
     reporter: "All Things MKE",
     handle: "@MustangsFan",
-	profile: "PROFILE",
+	profile: "https://milwaukeerecord.com/wp-content/uploads/2020/08/mustangsuni.jpg",
     category: "rumor",
     time: "Nov 8, 6:58 PM",
     text: "Ayoooooo, if we get Gibbs on this team BUILD THE STATUE OF MIKE NOW!!!! #ChampionshipOnTheWay",
@@ -397,7 +581,7 @@ const glflSocialFeed = [
     reposts: 47,
     reporter: "Blizzard Fan 4 Life",
     handle: "@BlizzardNumber1Fan",
-	profile: "PROFILE",
+	profile: "https://images.naturelovegift.com/wp-content/uploads/2025/07/15072203/2025-Green-Bay-Blizzard-x-Dairy-Night-Special-Hoodie-InspirDG-1.jpg",
     category: "rumor",
     time: "Nov 8, 6:22 PM",
     text: "EXCUSE ME??? ? We start 3-0, trade JSN and McBride to Vegas, watch them win FOUR STRAIGHT while we fall apart, and NOW we're sending JAHMYR GIBBS TO YOUR DAD'S TEAM?! Mason, this is the GLFL, not a family business!!! Somebody check if Milwaukee is paying Tucson child support at this point. #SaveTheSugarSkulls",
@@ -459,7 +643,7 @@ const glflSocialFeed = [
     reposts: 0,
     reporter: "Blizzard Fan 4 Life",
     handle: "@BlizzardNumber1Fan",
-	profile: "PROFILE",
+	profile: "https://images.naturelovegift.com/wp-content/uploads/2025/07/15072203/2025-Green-Bay-Blizzard-x-Dairy-Night-Special-Hoodie-InspirDG-1.jpg",
     category: "rumor",
     time: "Oct 27, 4:22 PM",
     text: "@RamirezReports is saying that Gibbs asked for a TRADE!! Brooo, @Sugarskulls need to fire Mason as GM, dude is trash!"
