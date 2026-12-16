@@ -5,7 +5,269 @@ const glflSocialFeed = [
 
 
 	
-		{
+
+{
+    id: "2026-12-16-evan-september-reminder",
+    quotePost: "2026-12-16-vance-out-of-office",
+    likes: 1482,
+    reposts: 329,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 16, 12:10 PM",
+    text: "Already preparing my opening statement for the 2027 Power Rankings."
+},
+	
+	
+	{
+    id: "2026-12-16-vance-out-of-office",
+    likes: 2104,
+    reposts: 487,
+    reporter: "Marcus Vance",
+    handle: "@MVanceGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "leaguenews",
+    time: "Dec 16, 11:55 AM",
+    text: "The 2026 Power Rankings are officially frozen. Any further complaints regarding the formula will be addressed in September 2027. Thank you for your understanding."
+},
+	
+{
+    id: "2026-12-16-gallagher-final-number-one",
+    likes: 864,
+    reposts: 172,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 16, 11:40 AM",
+    text: "Milwaukee finishes nearly 600 Power Index points ahead of everyone else. Despite the recent struggles, the numbers confirm what this team is capable of. Now go prove it in the playoffs."
+},
+{
+    id: "2026-12-16-mustangs-fan-banner",
+    likes: 721,
+    reposts: 136,
+    reporter: "All Things MKE",
+    handle: "@MustangsFan",
+	profile: "https://milwaukeerecord.com/wp-content/uploads/2020/08/mustangsuni.jpg",
+    category: "leaguenews",
+    time: "Dec 16, 11:35 AM",
+    text: "First in the Power Rankings is nice. But we hang championship banners, plural. We have actual work to do."
+},
+{
+    id: "2026-12-16-maddox-momentum",
+    likes: 1028,
+    reposts: 241,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
+    category: "leaguenews",
+    time: "Dec 16, 11:30 AM",
+    text: "Vegas gained 900.7 Power Index points this week, the most in the league. Unfortunately for the remaining playoff teams, the Knight Hawks don't have to carry their 0-4 start into the postseason."
+},
+
+	{
+    id: "2026-12-16-vegas-fan-fifth",
+    likes: 937,
+    reposts: 203,
+    reporter: "Vegas Was Never Dead",
+    handle: "@VegasWasNeverDead",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAepPLDX5wmB4wjzqYjajk3cr-1_UWetFv0gGLJff1KKWrdJF6FAUVavo&s=10",
+    category: "leaguenews",
+    time: "Dec 16, 11:25 AM",
+    text: "Fifth in the rankings. First on Mason Bautch's list of teams he doesn't want to play. I'll take it."
+	},
+	
+{
+    id: "2026-12-16-whitaker-sixth",
+    likes: 684,
+    reposts: 119,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "leaguenews",
+    time: "Dec 16, 11:20 AM",
+    text: "Cleveland finishes sixth in the Power Index with nine victories and the third-largest increase of Week 14. The Gladiators have spent the season being overlooked. I suspect they are perfectly comfortable with that."
+},
+{
+    id: "2026-12-16-callahan-fourth",
+    likes: 738,
+    reposts: 146,
+    reporter: "Jake Callahan",
+	handle: "@JCallahanGLFL",
+	bureau: "Northern Arizona Bureau",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
+    category: "leaguenews",
+    time: "Dec 16, 11:15 AM",
+    text: "Northern Arizona is fourth in the final Power Rankings despite entering the playoffs as the seventh seed. If you're looking for evidence that the Wranglers are more dangerous than their record suggests, there it is."
+},
+{
+    id: "2026-12-16-jack-championship-reminder",
+    likes: 672,
+    reposts: 124,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
+    category: "leaguenews",
+    time: "Dec 16, 11:10 AM",
+    text: "Boston finishes seventh in the Power Rankings. Boston also remains the defending GLFL champion. Only one of those statements involves a trophy."
+},
+{
+    id: "2026-12-16-russo-trophy",
+    quotePost: "2026-12-16-inferno-fan-customer-service",
+    likes: 987,
+    reposts: 176,
+    reporter: "Frank Russo",
+    handle: "@RussoRemembers",
+    bureau: "Miami",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_fH3GzqWsFn3OfIYcxIS0VA8WAgieiZjEO0VMpk8T-u5wakhMS9mfylnS&s=10",
+    category: "leaguenews",
+    time: "Dec 16, 11:05 AM",
+    text: "Miami won ten games in 2019. I don't remember anyone asking for our Power Score when we lifted the trophy."
+},
+{
+    id: "2026-12-16-inferno-fan-customer-service",
+    likes: 1402,
+    reposts: 283,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
+    category: "leaguenews",
+    time: "Dec 16, 11:00 AM",
+    text: "We won ten games and finished eighth. Does this spreadsheet have a customer service department?"
+},
+{
+    id: "2026-12-16-reed-chicago-final",
+    likes: 427,
+    reposts: 76,
+    reporter: "Marcus Reed",
+    handle: "@MarcusReed",
+    bureau: "Chicago",
+	profile: "https://framerusercontent.com/images/pEA9rY2OIaROXKmBnWYoeIk2PRQ.jpg?width=1365&height=2048",
+    category: "leaguenews",
+    time: "Dec 16, 10:55 AM",
+    text: "Ninth in the Power Rankings. Nine points short of the playoffs. I have developed a considerable dislike for the number nine."
+},
+{
+    id: "2026-12-16-thompson-philly-finish",
+    likes: 496,
+    reposts: 92,
+    reporter: "Derek Thompson",
+    handle: "@DerekSeesIt",
+    bureau: "Philadelphia",
+	profile: "https://pbs.twimg.com/profile_images/2093501497673674753/OrmD5Wp3_400x400.jpg",
+    category: "leaguenews",
+    time: "Dec 16, 10:50 AM",
+    text: "Philadelphia posted the second-largest Power Index increase of the final week. A little late, obviously, but something worth building on heading into 2027."
+},
+{
+    id: "2026-12-16-bennett-la-final",
+    likes: 438,
+    reposts: 81,
+    reporter: "Sarah Bennett",
+    handle: "@SBennettStats",
+    bureau: "Los Angeles",
+	profile: "https://hokiesports.com/imgproxy/7YSS24G0tvfpJ2KDgJ628aQcktjIhgzbMr0oqggwuLo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjUvMTAvMDIvcklMeTJ4Wnh5QjkySlNtbXdhQ1FNeUlyVHYyeHBZNzVZbFh5dEtoZy5wbmc.png",
+    category: "leaguenews",
+    time: "Dec 16, 10:45 AM",
+    text: "Los Angeles finishes eleventh in the final Power Rankings. After a record-setting 2025 campaign, the numbers tell a very different story this year. The Wildcats have a significant offseason ahead."
+},
+{
+    id: "2026-12-16-deluca-brooklyn-freeze",
+    likes: 782,
+    reposts: 158,
+    reporter: "Tony DeLuca",
+    handle: "@TonyTakes",
+    bureau: "Brooklyn",
+	profile: "https://www.retireguide.com/wp-content/uploads/anthony_deluca-scaled.jpg",
+    category: "leaguenews",
+    time: "Dec 16, 10:40 AM",
+    text: "Marcus has announced that the Power Rankings are frozen. Brooklyn would like to request that they be thawed, deleted and never discussed again."
+},
+{
+    id: "2026-12-16-blizzard-fan-final-rankings",
+    likes: 2193,
+    reposts: 491,
+    reporter: "Blizzard Fan 4 Life",
+    handle: "@BlizzardNumber1Fan",
+    profile: "https://images.naturelovegift.com/wp-content/uploads/2025/07/15072203/2025-Green-Bay-Blizzard-x-Dairy-Night-Special-Hoodie-InspirDG-1.jpg",
+    category: "leaguenews",
+    time: "Dec 16, 10:35 AM",
+    text: "Third in the Power Rankings. First in scoring. First in MVP voting. First in offseason depression."
+},
+{
+    id: "2026-12-16-ramirez-tucson-legacy",
+    likes: 824,
+    reposts: 183,
+    reporter: "Alex Ramirez",
+    handle: "@RamirezReports",
+    bureau: "Tucson",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ThH3PAkEHFaDfZNXIZEnmO11Wnv51V_Ql96Moino6w&s=10",
+    category: "leaguenews",
+    time: "Dec 16, 10:30 AM",
+    text: "Tucson finishes third in the Power Index, the only team among the top eight not participating in the playoffs. The 2026 Sugar Skulls will be a fascinating case study for years to come."
+},
+{
+    id: "2026-12-16-titans-fan-spreadsheet-fallen",
+    quotePost: "2026-12-16-evan-second-place",
+    likes: 1638,
+    reposts: 347,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSog4n-8IUHhsRhVAAltrd-9oTpNGFjrELY-D1nTYmmBcGcNu6THvWcCo&s=10",
+    category: "leaguenews",
+    time: "Dec 16, 10:25 AM",
+    text: "THE SPREADSHEET HAS FALLEN. CEDAR RAPIDS IS FREE."
+},
+{
+    id: "2026-12-16-vance-behave-accordingly",
+    quotePost: "2026-12-16-evan-second-place",
+    likes: 1872,
+    reposts: 412,
+    reporter: "Marcus Vance",
+    handle: "@MVanceGLFL",
+    bureau: "GLFL National",
+    profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "leaguenews",
+    time: "Dec 16, 10:20 AM",
+    text: "You moved up one position by 3.1 points. Please behave accordingly."
+},
+{
+    id: "2026-12-16-evan-second-place",
+    quotePost: "2026-12-16-vance-final-power-rankings",
+    likes: 2416,
+    reposts: 586,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 16, 10:15 AM",
+    text: "SECOND PLACE. I WOULD LIKE TO THANK EVERYONE WHO SUPPORTED ME DURING THIS DIFFICULT JOURNEY."
+},
+{
+    id: "2026-12-16-vance-final-power-rankings",
+    likes: 1736,
+    reposts: 394,
+    reporter: "Marcus Vance",
+    handle: "@MVanceGLFL",
+    bureau: "GLFL National",
+    profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "article",
+    time: "Dec 16, 10:00 AM",
+    text: "Milwaukee finishes No. 1. Cedar Rapids finally overtakes Tucson. Vegas records the largest gain of the final week. The official 2026 GLFL Power Rankings are complete. And yes, @EvanMercer, I checked the math.",
+    link: "../pages/Weekly/PowerRankings/2026-12-16-Week14-PowerRankings.html",
+    linkText: "Read the Final 2026 Power Rankings"
+},
+	
+	
+	{
 	id: "2026-12-15-glfl-league-GMOY",
 	likes: 700,
 	reposts: 3,
@@ -248,7 +510,7 @@ const glflSocialFeed = [
     reporter: "Sarah Bennett",
     handle: "@SBennettStats",
     bureau: "Los Angeles",
-		profile: "https://hokiesports.com/imgproxy/7YSS24G0tvfpJ2KDgJ628aQcktjIhgzbMr0oqggwuLo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjUvMTAvMDIvcklMeTJ4Wnh5QjkySlNtbXdhQ1FNeUlyVHYyeHBZNzVZbFh5dEtoZy5wbmc.png",
+	profile: "https://hokiesports.com/imgproxy/7YSS24G0tvfpJ2KDgJ628aQcktjIhgzbMr0oqggwuLo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjUvMTAvMDIvcklMeTJ4Wnh5QjkySlNtbXdhQ1FNeUlyVHYyeHBZNzVZbFh5dEtoZy5wbmc.png",
     category: "leaguenews",
     time: "Dec 15, 12:10 PM",
     text: "Los Angeles finishes with ten losses for the first time in franchise history. Its 2025 scoring record has fallen from first to fifth in a single season. A difficult year ends with a particularly difficult final chapter."
@@ -578,7 +840,7 @@ const glflSocialFeed = [
     likes: 1146,
     reposts: 307,
     reporter: "Marcus Vance",
-    handle: "@MVancegGLFL",
+    handle: "@MVanceGLFL",
     bureau: "GLFL National",
 	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
     category: "article",
@@ -662,7 +924,7 @@ const glflSocialFeed = [
     likes: 687,
     reposts: 183,
     reporter: "Marcus Vance",
-    handle: "@MVancegGLFL",
+    handle: "@MVanceGLFL",
     bureau: "GLFL National",
 	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
     category: "article",
