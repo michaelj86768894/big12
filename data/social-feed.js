@@ -83,7 +83,7 @@ const glflSocialFeed = [
     reporter: "Cole Maddox",
     handle: "@ColeCallsIt",
     bureau: "Vegas",
-    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
     category: "leaguenews",
     time: "Dec 15, 1:05 PM",
     text: "First division championship since 2015. First victory over Milwaukee since 2019. Dave Nguyen's first victory over Michael Bautch EVER! Quite a productive weekend for a team that was supposedly finished in October."
@@ -347,7 +347,7 @@ const glflSocialFeed = [
     reporter: "Cole Maddox",
     handle: "@ColeCallsIt",
     bureau: "Vegas",
-    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
     category: "article",
     time: "Dec 10, 9:31 AM",
     text: "Started 0-4. Haven't beaten Milwaukee since 2019. Dave has never beaten Mike. Haven't won a division since 2015. Win on Sunday and all of that becomes the opening paragraph of a championship story."
@@ -808,7 +808,7 @@ const glflSocialFeed = [
     reporter: "Cole Maddox",
     handle: "@ColeCallsIt",
     bureau: "Vegas",
-    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
     category: "leaguenews",
     time: "Dec 8, 3:42 PM",
     text: "We were favored by 58 and beat a one-win team by seven. No further questions. Please direct your attention to the Superior Division standings."
@@ -1056,7 +1056,7 @@ const glflSocialFeed = [
     reporter: "Cole Maddox",
     handle: "@ColeCallsIt",
     bureau: "Vegas",
-    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
     category: "leaguenews",
     time: "Dec 2, 3:08 PM",
     text: "Northern Arizona is fourth. Vegas is fifth. Tucson is second. Anyway, greetings from FIRST PLACE in the Superior Division."
@@ -1098,7 +1098,7 @@ const glflSocialFeed = [
     reporter: "Cole Maddox",
     handle: "@ColeCallsIt",
     bureau: "Vegas",
-    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
     category: "leaguenews",
     time: "Dec 2, 1:00 PM",
     text: "Remember when Vegas was 0-4 and everyone was preparing the obituary? The Knight Hawks are now in FIRST PLACE. I'd like to thank the rest of the Superior Division for its generous cooperation. #KnightHawks"
@@ -1431,7 +1431,7 @@ const glflSocialFeed = [
     reporter: "Cole Maddox",
     handle: "@ColeCallsIt",
     bureau: "Las Vegas",
-    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
     category: "trade",
     time: "Oct 14, 8:41 PM",
     text: "Dave Nguyen finally wins a game, trades Derrick Henry and Ja'Marr Chase, and somehow comes away with Jaxon Smith-Njigba and Trey McBride. Oh, and his next opponent is the guy who just traded him those players. If McBride scores 30 against Tucson, I'm personally sending Mason a thank-you card."
