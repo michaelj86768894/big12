@@ -5,7 +5,282 @@ const glflSocialFeed = [
 
 
 	
+		{
+	id: "2026-12-15-glfl-league-GMOY",
+	likes: 700,
+	reposts: 3,
+	accountType: "league",
+	profile: "images/Logo.png",
+	reporter: "GLFL",
+	handle: "@GLFL",
+	bureau: "League Office",
+	category: "leaguenews",
+	time: "Dec 15, 3:18 PM",
+	text: "Congratulations to Cedar Rapids GM Mitch Smith on winning Gm of the Year.",
+},
+	
 
+	
+	{
+    id: "2026-12-15-evan-gm-of-year",
+	quotePost: "2026-12-15-titans-league-GMOY",
+    likes: 1209,
+    reposts: 298,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 15, 2:30 PM",
+    text: "Eleven wins. Division champions. Number one seed. GM of the Year for Mitch. @MVanceGLFL has until tomorrow morning to figure out how to congratulate us on being third again."
+},
+	
+	
+	{
+	id: "2026-12-15-titans-league-GMOY",
+	likes: 700,
+	reposts: 3,
+	accountType: "team",
+        profile: "images/CedarRapids.png",
+        reporter: "Cedar Rapids Titans",
+		handle: "@CRTitans",
+		bureau: "Cedar Rapids",
+	category: "leaguenews",
+	time: "Dec 15, 2:18 PM",
+	text: "Congratulations to Mitch Smith on winning the 2026 GLFL GM of the Year award. With a team record 11 wins this season and the Erie division championship! Good luck in the playoffs.",
+},
+	
+	
+
+
+{
+    id: "2026-12-15-gallagher-playoff-reset",
+    likes: 537,
+    reposts: 106,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 15, 1:15 PM",
+    text: "Four losses in five games is concerning. There is no way around that. But Milwaukee's eleventh playoff appearance begins with a clean slate. Championships aren't awarded in Week 14."
+},
+{
+    id: "2026-12-15-vegas-fan-division-champs",
+    likes: 1537,
+    reposts: 389,
+    reporter: "Vegas Was Never Dead",
+    handle: "@VegasWasNeverDead",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAepPLDX5wmB4wjzqYjajk3cr-1_UWetFv0gGLJff1KKWrdJF6FAUVavo&s=10",
+    category: "leaguenews",
+    time: "Dec 15, 1:10 PM",
+    text: "0-4. Everybody had jokes. 8-6. Division champions. Second-highest scoring season EVER. Where did everybody go?"
+},
+{
+    id: "2026-12-15-maddox-vegas-arrived",
+    likes: 873,
+    reposts: 214,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "https://static.wikia.nocookie.net/martintv/images/0/01/Carl_Anthony_Payne_II.png/revision/latest/thumbnail/width/360/height/360?cb=20191124092228",
+    category: "leaguenews",
+    time: "Dec 15, 1:05 PM",
+    text: "First division championship since 2015. First victory over Milwaukee since 2019. Dave Nguyen's first victory over Michael Bautch EVER! Quite a productive weekend for a team that was supposedly finished in October."
+},
+{
+    id: "2026-12-15-blizzard-fan-brooklyn",
+    likes: 2816,
+    reposts: 684,
+    reporter: "Blizzard Fan 4 Life",
+    handle: "@BlizzardNumber1Fan",
+    profile: "https://images.naturelovegift.com/wp-content/uploads/2025/07/15072203/2025-Green-Bay-Blizzard-x-Dairy-Night-Special-Hoodie-InspirDG-1.jpg",
+    category: "leaguenews",
+    time: "Dec 15, 1:00 PM",
+    text: "WE SCORED 2,860 POINTS AND HAVE THE SAME NUMBER OF PLAYOFF GAMES AS BROOKLYN. Do we fire our GM?"
+},
+{
+    id: "2026-12-15-mustangs-fan-investigation-closed",
+    quotePost: "2026-12-10-ramirez-tanking-investigation",
+    likes: 2104,
+    reposts: 576,
+    reporter: "All Things MKE",
+    handle: "@MustangsFan",
+	profile: "https://milwaukeerecord.com/wp-content/uploads/2020/08/mustangsuni.jpg",
+    category: "leaguenews",
+    time: "Dec 15, 12:55 PM",
+    text: "The commissioner survived the tanking investigation because the guy threatening to investigate him lost his own game. This league is a sitcom."
+},
+{
+    id: "2026-12-15-whitaker-eleven-of-twelve",
+    likes: 1482,
+    reposts: 327,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "leaguenews",
+    time: "Dec 15, 12:50 PM",
+    text: "Tucson spent the entire week discussing Milwaukee, Vegas, Boston and Northern Arizona. Perhaps they should have spent a little more time discussing Cleveland. 11 of the last 12."
+},
+{
+    id: "2026-12-15-ramirez-gibbs-what-if",
+    quotePost: "2026-12-15-tucson-league-MVP",
+    likes: 947,
+    reposts: 218,
+    reporter: "Alex Ramirez",
+    handle: "@RamirezReports",
+    bureau: "Tucson",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ThH3PAkEHFaDfZNXIZEnmO11Wnv51V_Ql96Moino6w&s=10",
+    category: "leaguenews",
+    time: "Dec 15, 12:45 PM",
+    text: "Jahmyr Gibbs is officially the 2026 GLFL MVP with 455.90 points. His absence in Week 14 will haunt Tucson all offseason. The Sugar Skulls needed their best player in their biggest game. He couldn't play."
+},
+
+		{
+	id: "2026-12-15-glfl-league-MVP",
+	likes: 700,
+	reposts: 3,
+	accountType: "league",
+	profile: "images/Logo.png",
+	reporter: "GLFL",
+	handle: "@GLFL",
+	bureau: "League Office",
+	category: "leaguenews",
+	time: "Dec 15, 12:48 PM",
+	text: "Congratulations to Tucson Sugar Skulls RB Jahmyr Gibbs, your 2026 GLFL MVP",
+	image: "images/WeeklyImages/gibbs-MVP-2026.png"
+},
+	
+
+	
+			{
+	id: "2026-12-15-tucson-league-MVP",
+	likes: 980,
+	reposts: 43,
+	accountType: "team",
+	profile: "images/Tucson.png",
+	reporter: "Tucson Sugar Skulls",
+	handle: "@Sugarskulls",
+	bureau: "Tucson",
+	category: "leaguenews",
+	time: "Sep 15, 12:48 PM",
+	text: "Congratulations to Tucson Sugar Skulls RB Jahmyr Gibbs, your 2026 GLFL MVP",
+	image: "images/WeeklyImages/gibbs-MVP-2026.png"
+},
+	
+	
+	{
+    id: "2026-12-15-reed-chicago-eliminated",
+    likes: 628,
+    reposts: 139,
+    reporter: "Marcus Reed",
+    handle: "@MarcusReed",
+    bureau: "Chicago",
+	profile: "https://framerusercontent.com/images/pEA9rY2OIaROXKmBnWYoeIk2PRQ.jpg?width=1365&height=2048",
+    category: "leaguenews",
+    time: "Dec 15, 12:40 PM",
+    text: "Northern Arizona lost. Tucson lost. Everything Chicago needed happened. Except a Chicago victory. Nine points separated this team from completing an incredible comeback. A brutal ending."
+},
+{
+    id: "2026-12-15-callahan-wranglers-survive",
+    likes: 714,
+    reposts: 168,
+	reporter: "Jake Callahan",
+	handle: "@JCallahanGLFL",
+	bureau: "Northern Arizona Bureau",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
+    category: "leaguenews",
+    time: "Dec 15, 12:35 PM",
+    text: "Was it pretty? Absolutely not. Did Northern Arizona receive an enormous amount of help? Absolutely. Are the Wranglers in the playoffs? ABSOLUTELY."
+},
+{
+    id: "2026-12-15-thompson-philly-spoiler",
+    likes: 482,
+    reposts: 91,
+    reporter: "Derek Thompson",
+    handle: "@DerekSeesIt",
+    bureau: "Philadelphia",
+	profile: "https://pbs.twimg.com/profile_images/2093501497673674753/OrmD5Wp3_400x400.jpg",
+    category: "leaguenews",
+    time: "Dec 15, 12:30 PM",
+    text: "Philadelphia delivered 234.75 points and ended a seven-game losing streak against Northern Arizona. The Soul did everything they could to shake up the playoff race. Apparently nobody wanted to take advantage."
+},
+{
+    id: "2026-12-15-inferno-nation-century",
+    likes: 872,
+    reposts: 204,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
+    category: "leaguenews",
+    time: "Dec 15, 12:25 PM",
+    text: "Three wins last year. Ten wins this year. Division champions. 100 franchise regular-season victories. Richard Head, talk yo shit!"
+},
+{
+    id: "2026-12-15-russo-miami-2019",
+    likes: 641,
+    reposts: 127,
+    reporter: "Frank Russo",
+    handle: "@RussoRemembers",
+    bureau: "Miami",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_fH3GzqWsFn3OfIYcxIS0VA8WAgieiZjEO0VMpk8T-u5wakhMS9mfylnS&s=10",
+    category: "leaguenews",
+    time: "Dec 15, 12:20 PM",
+    text: "The last time Miami won ten regular-season games, it finished the year holding the championship trophy. That was 2019. Seven years later, the Inferno have given themselves another opportunity."
+},
+{
+    id: "2026-12-15-boston-champions-alive",
+    likes: 752,
+    reposts: 184,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
+    category: "leaguenews",
+    time: "Dec 15, 12:15 PM",
+    text: "Three consecutive winning seasons for the first time in franchise history. Fifty career victories for Chris Cholka. And the defending champions are still standing. Nobody has taken Boston's crown yet."
+},
+{
+    id: "2026-12-15-bennett-wildcats-records",
+    likes: 518,
+    reposts: 112,
+    reporter: "Sarah Bennett",
+    handle: "@SBennettStats",
+    bureau: "Los Angeles",
+		profile: "https://hokiesports.com/imgproxy/7YSS24G0tvfpJ2KDgJ628aQcktjIhgzbMr0oqggwuLo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjUvMTAvMDIvcklMeTJ4Wnh5QjkySlNtbXdhQ1FNeUlyVHYyeHBZNzVZbFh5dEtoZy5wbmc.png",
+    category: "leaguenews",
+    time: "Dec 15, 12:10 PM",
+    text: "Los Angeles finishes with ten losses for the first time in franchise history. Its 2025 scoring record has fallen from first to fifth in a single season. A difficult year ends with a particularly difficult final chapter."
+},
+{
+    id: "2026-12-15-deluca-brooklyn-finale",
+    likes: 497,
+    reposts: 108,
+    reporter: "Tony DeLuca",
+    handle: "@TonyTakes",
+    bureau: "Brooklyn",
+	profile: "https://www.retireguide.com/wp-content/uploads/anthony_deluca-scaled.jpg",
+    category: "leaguenews",
+    time: "Dec 15, 12:05 PM",
+    text: "Every starter scored double digits. Brooklyn put up 186 points. Lost by 2.30 to the best team in the league. If you wanted a summary of the 2026 Brooklyn Bolts season, there it is."
+},
+{
+    id: "2026-12-15-calloway-week14-recap",
+    likes: 1842,
+    reposts: 463,
+    reporter: "Ethan Calloway",
+    handle: "@ECallowayGLFL",
+    bureau: "GLFL National",
+	profile: "https://wsvn.com/wp-content/uploads/sites/2/2019/01/ETHAN-CALLOWAY_506.png",
+    category: "article",
+    time: "Dec 15, 12:00 PM",
+    text: "Four teams broke the previous scoring record. One missed the playoffs. Cedar Rapids made franchise history, Vegas completed its comeback, and Miami reached 100 wins. The regular season is officially over. Your Week 14 recap is here.",
+    link: "../pages/Weekly/WeeklyRecap/2026-12-15-Week14-Recap.html",
+    linkText: "Read the Week 14 Recap"
+},
+	
+	
 {
     id: "2026-12-10-blizzard-fan-commissioner-password",
     quotePost: "2026-12-10-ramirez-tanking-investigation",
@@ -179,10 +454,10 @@ const glflSocialFeed = [
     id: "2026-12-10-callahan-division-opportunity",
     likes: 342,
     reposts: 78,
-    reporter: "Jake Callahan",
-    handle: "@CallahanCorner",
-    bureau: "Northern Arizona",
-	profile: "https://image.cnbcfm.com/api/v1/image/108077742-1734548168837-CNBC_headshots-2229_v2.jpg?v=1734548826&w=800&h=600&ffmt=webp",
+	reporter: "Jake Callahan",
+	handle: "@JCallahanGLFL",
+	bureau: "Northern Arizona Bureau",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
     category: "article",
     time: "Dec 10, 9:06 AM",
     text: "Win and we're in. Win and Milwaukee beats Vegas, WE WIN THE DIVISION. Jason Richmond is one victory away from the best season of his GM career. Is it Sunday yet?"
@@ -194,7 +469,7 @@ const glflSocialFeed = [
     reporter: "Jack Callahan",
     handle: "@JC_BeanTown",
     bureau: "Boston",
-	profile: "https://image.cnbcfm.com/api/v1/image/108077742-1734548168837-CNBC_headshots-2229_v2.jpg?v=1734548826&w=800&h=600&ffmt=webp",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
     category: "article",
     time: "Dec 10, 9:05 AM",
     text: "Three consecutive winning seasons would be a franchise first. Chris Cholka is one victory away from 50 career wins. Both milestones would be wonderful. But first, let's make sure the defending champions actually get to defend their championship."
@@ -793,7 +1068,7 @@ const glflSocialFeed = [
     reporter: "Jack Callahan",
     handle: "@JC_BeanTown",
     bureau: "Boston",
-	profile: "https://image.cnbcfm.com/api/v1/image/108077742-1734548168837-CNBC_headshots-2229_v2.jpg?v=1734548826&w=800&h=600&ffmt=webp",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
     category: "leaguenews",
     time: "Dec 2, 3:00 PM",
     text: "Three straight wins. Just beat Miami by nearly 40. Only 26 Power Score points behind them. But please, continue discussing Milwaukee and Tucson. The defending champions are perfectly comfortable being ignored. #Brawlers"
@@ -1274,7 +1549,7 @@ const glflSocialFeed = [
 	reporter: "Jake Callahan",
 	handle: "@JCallahanGLFL",
 	bureau: "Northern Arizona Bureau",
-	profile: "https://image.cnbcfm.com/api/v1/image/108077742-1734548168837-CNBC_headshots-2229_v2.jpg?v=1734548826&w=800&h=600&ffmt=webp",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
 	category: "trade",
 	time: "Oct 6, 4:49 PM",
 	text: "TRADE: Northern Arizona is sending Matthew Golden and Kyle Pitts to Cleveland for Rome Odunze and Hunter Henry. Jason Richmond is 3-1 and apparently isn't interested in standing still. Love getting Henry as a solid start-able TE but man losing Golden hurts. @NAZWranglers",
@@ -1399,10 +1674,10 @@ const glflSocialFeed = [
     quotePost: "2026-09-24-thompson-philly-fast-start",
 	likes: 68,
 	reposts: 12,
-	reporter: "Jack Callahan",
-	handle: "@JC_BeanTown",
-	bureau: "Boston",
-	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb4F7OFEbcvaFd7JpcmJZt1TV9JqdEdWiD1s4LfNDCEObqHlGHj7BUvHai&s=10",
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
 	category: "leaguenews",
 	time: "Sep 27, 1:32 PM",
 	text: "Two Boston receivers playing. Two halves underway. Zero points between them at halftime. After Philadelphia's 82.2-point head start Thursday night, this is about the last thing the @BostonBrawlersGLFL needed. The champs aren't dead yet, but that 3-0 start is officially in some trouble. #BrawlOn"
@@ -1415,8 +1690,8 @@ const glflSocialFeed = [
 	reposts: 9,
 	reporter: "Jake Callahan",
 	handle: "@JCallahanGLFL",
-	bureau: "Northern Arizona",
-	profile: "https://image.cnbcfm.com/api/v1/image/108077742-1734548168837-CNBC_headshots-2229_v2.jpg?v=1734548826&w=800&h=600&ffmt=webp",
+	bureau: "Northern Arizona Bureau",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
 	category: "leaguenews",
 	time: "Sep 24, 10:31 PM",
 	text: "Jordan Love: 39.6. Matthew Golden: 25.0. That's 64.6 points from two starters and suddenly a coin-flip matchup has swung 57% toward @NAZWranglers. LA has owned this series for years. Northern Arizona looks pretty interested in changing the conversation tonight. #WrangleUp"
@@ -1748,10 +2023,10 @@ const glflSocialFeed = [
         id: "2026-09-11-mack-wilson",
         likes: 1,
         reposts: 4,
-		profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb4F7OFEbcvaFd7JpcmJZt1TV9JqdEdWiD1s4LfNDCEObqHlGHj7BUvHai&s=10",
-        reporter: "Jack Callahan",
-		handle: "@JC_BeanTown",
-		bureau: "Boston",
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
 		category: "roster",
 		type: "\u{1F6A8} ROSTER MOVE",
 		time: "Sep 11, 7:32 AM",
