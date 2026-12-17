@@ -5,7 +5,153 @@ const glflSocialFeed = [
 
 
 	
+{
+    id: "2026-12-17-evan-bye-week",
+    likes: 1248,
+    reposts: 237,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 17, 2:35 PM",
+    text: "Good luck to everyone participating in Wild Card Weekend. I will be enjoying the privileges associated with winning eleven football games."
+},
+{
+    id: "2026-12-17-titans-fan-bye",
+    likes: 1064,
+    reposts: 214,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSog4n-8IUHhsRhVAAltrd-9oTpNGFjrELY-D1nTYmmBcGcNu6THvWcCo&s=10",
+    category: "leaguenews",
+    time: "Dec 17, 2:30 PM",
+    text: "No lineup decisions. No Monday night panic. No Marcus Vance spreadsheet. This is the greatest weekend of my life."
+},
+{
+    id: "2026-12-17-inferno-nation-underdogs",
+    likes: 1426,
+    reposts: 318,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
+    category: "leaguenews",
+    time: "Dec 17, 2:25 PM",
+    text: "Ten wins. Division champions. Home playoff game. Still the underdog according to ESPN. At this point I think they just don't like us."
+},
+{
+    id: "2026-12-17-russo-perfect-record",
+    likes: 918,
+    reposts: 183,
+    reporter: "Frank Russo",
+    handle: "@RussoRemembers",
+    bureau: "Miami",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_fH3GzqWsFn3OfIYcxIS0VA8WAgieiZjEO0VMpk8T-u5wakhMS9mfylnS&s=10",
+    category: "leaguenews",
+    time: "Dec 17, 2:20 PM",
+    text: "Richard Head is 2-0 in the postseason. The last time Miami won ten regular-season games, we won the Lakefront Bowl. I've seen this story before, and I rather enjoyed the ending."
+},
+{
+    id: "2026-12-17-callahan-richmond-redemption",
+    likes: 864,
+    reposts: 167,
+    reporter: "Jake Callahan",
+	handle: "@JCallahanGLFL",
+	bureau: "Northern Arizona Bureau",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
+    category: "leaguenews",
+    time: "Dec 17, 2:15 PM",
+    text: "Jason Richmond's first playoff loss came with Miami in 2012. Fourteen years later, he can earn his first playoff victory against Miami. You couldn't write a better redemption story."
+},
+{
+    id: "2026-12-17-vegas-fan-revenge-tour",
+    likes: 1638,
+    reposts: 372,
+    reporter: "Vegas Was Never Dead",
+    handle: "@VegasWasNeverDead",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAepPLDX5wmB4wjzqYjajk3cr-1_UWetFv0gGLJff1KKWrdJF6FAUVavo&s=10",
+    category: "leaguenews",
+    time: "Dec 17, 2:10 PM",
+    text: "Last week Dave beat Mike for the first time. This week he gets a chance to beat Boston for the first time. The revenge tour continues."
+},
+{
+    id: "2026-12-17-maddox-boston-test",
+    likes: 1274,
+    reposts: 286,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
+    category: "leaguenews",
+    time: "Dec 17, 2:05 PM",
+    text: "Vegas went from 0-4 to division champions. Eliminating the defending champions would be a fitting next chapter. Dave Nguyen has never beaten Boston. He'd never beaten Milwaukee before last weekend, either."
+},
+{
+    id: "2026-12-17-jack-defending-champions",
+    likes: 1392,
+    reposts: 284,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
+    category: "leaguenews",
+    time: "Dec 17, 2:00 PM",
+    text: "Everyone seems very excited about Vegas. Understandably so. Just a friendly reminder that Chris Cholka has won his last three playoff games and his last three meetings with the Knight Hawks."
+},
+{
+    id: "2026-12-17-whitaker-cleveland-warning",
+    likes: 1082,
+    reposts: 223,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "leaguenews",
+    time: "Dec 17, 1:50 PM",
+    text: "Cleveland defeated Miami and Tucson in consecutive weeks. Milwaukee has lost four of its last five. Both teams finished 9-5. I'm not entirely convinced this should be a 36-point projected spread."
+},
+{
+    id: "2026-12-17-mustangs-fan-concern",
+    quotePost: "2026-12-17-mercer-wildcard-preview",
+    likes: 1674,
+    reposts: 358,
+    reporter: "All Things MKE",
+    handle: "@MustangsFan",
+	profile: "https://milwaukeerecord.com/wp-content/uploads/2020/08/mustangsuni.jpg",
+    category: "leaguenews",
+    time: "Dec 17, 1:45 PM",
+    text: "Nah you always go against us in the regular season. Keep that same energy in the playoffs bud"
+},
 
+{
+    id: "2026-12-17-gallagher-playoff-record",
+    likes: 1126,
+    reposts: 236,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 17, 1:30 PM",
+    text: "Michael Bautch will manage his league-record 21st playoff game this weekend. Milwaukee and Cleveland have met three times in the postseason, including the 2014 Lakefront Bowl. Plenty of history between these franchises."
+},
+{
+    id: "2026-12-17-mercer-wildcard-preview",
+    likes: 2246,
+    reposts: 518,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "article",
+    time: "Dec 17, 1:25 PM",
+    text: "Seven teams. Six games. One champion. An Erie Division rivalry, the defending champions against the league's hottest contender, and a former Miami GM searching for his first playoff victory against the Inferno. The 2026 GLFL Wild Card Preview is here.",
+    link: "../pages/Weekly/WeeklyPreview/2026-12-17-WildCard-Preview.html",
+    linkText: "Read the Wild Card Playoff Preview"
+},
+	
+	
+	
 {
     id: "2026-12-16-evan-september-reminder",
     quotePost: "2026-12-16-vance-out-of-office",
