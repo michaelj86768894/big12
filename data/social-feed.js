@@ -6,6 +6,126 @@ const glflSocialFeed = [
 
 	
 {
+    id: "2026-12-20-oldtakes-wildcard-watch",
+    quotePost: "2026-12-17-mercer-wildcard-preview",
+    likes: 846,
+    reposts: 173,
+    reporter: "Old Takes Exposed",
+    handle: "@OldTakesExposed",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 20, 3:00 PM",
+    text: "Julian Mercer picked Miami and Vegas to advance. Their current combined win probability is 35%. We are monitoring developments."
+},
+{
+    id: "2026-12-20-blizzard-fan-vegas",
+    likes: 728,
+    reposts: 142,
+    reporter: "Blizzard Fan 4 Life",
+    handle: "@BlizzardNumber1Fan",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 20, 2:59 PM",
+    text: "Imagine eliminating Tucson from playoff contention and then immediately losing to a team that finished seventh in the Power Rankings. Vegas, please don't embarrass us like this."
+},
+{
+    id: "2026-12-20-jack-boston-reminder",
+    likes: 1028,
+    reposts: 216,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+    profile: "YOUR-JACK-CALLAHAN-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 20, 2:58 PM",
+    text: "Boston leads Vegas 112.10-97.85 and now has a 74% chance of advancing. Khalil Shakir has 29.00 points, Harold Fannin Jr. has 23.90, and Kyren Williams hasn't played yet. Apparently someone forgot to tell the defending champions about the Vegas revenge tour."
+},
+{
+    id: "2026-12-20-maddox-baker-struggles",
+    likes: 624,
+    reposts: 118,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "YOUR-COLE-MADDOX-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 20, 2:57 PM",
+    text: "Chuba Hubbard has 30 points. Baker Mayfield has 9.1. Vegas cannot afford that kind of disparity from its quarterback in an elimination game. Trey McBride, Josh Downs and Blake Cashman still have opportunities to rescue this."
+},
+{
+    id: "2026-12-20-inferno-fan-panic",
+    likes: 913,
+    reposts: 194,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 20, 2:56 PM",
+    text: "We spent fourteen weeks telling Marcus Vance that wins matter more than points. I would now like to request some additional points."
+},
+{
+    id: "2026-12-20-callahan-richmond-first-win",
+    likes: 812,
+    reposts: 167,
+    reporter: "Jake Callahan",
+    handle: "@CallahanCorner",
+    bureau: "Northern Arizona",
+    profile: "YOUR-JAKE-CALLAHAN-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 20, 2:55 PM",
+    text: "Jordan Love: 51.45. Christian McCaffrey: 34.20. Northern Arizona now has a 91% chance of eliminating Miami, with Breece Hall, Nakobe Dean and Dane Belton still to play. Jason Richmond's fourteen-year wait for his first playoff victory could finally be ending."
+},
+{
+    id: "2026-12-20-whitaker-cleveland-concern",
+    likes: 487,
+    reposts: 89,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+    profile: "YOUR-RYAN-WHITAKER-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 20, 2:54 PM",
+    text: "Cleveland leads Milwaukee by 37.70, but the Gladiators' projected total has fallen to 143.80. With seven Mustangs yet to begin playing, Cleveland desperately needs big performances from Bo Nix and Ashton Jeanty this afternoon."
+},
+{
+    id: "2026-12-20-mustangs-fan-trotter",
+    likes: 684,
+    reposts: 126,
+    reporter: "All Things MKE",
+    handle: "@MustangsFan",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 20, 2:53 PM",
+    text: "Jeremiah Trotter Jr. currently accounts for nearly 62% of Milwaukee's entire score, including home-field advantage. Somebody tell the offense that the playoffs started today."
+},
+{
+    id: "2026-12-20-evan-bye-week-entertainment",
+    likes: 1148,
+    reposts: 257,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "YOUR-EVAN-MERCER-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 20, 2:52 PM",
+    text: "Miami has a 9% chance of winning. Vegas has a 26% chance of winning. Milwaukee has 32.75 points. Cedar Rapids has a 100% chance of advancing. I am thoroughly enjoying Wild Card Weekend."
+},
+{
+    id: "2026-12-20-mercer-sunday-afternoon-update",
+    likes: 932,
+    reposts: 204,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "YOUR-JULIAN-MERCER-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 20, 2:50 PM",
+    text: "WILD CARD UPDATE: Northern Arizona is projected to eliminate Miami, Boston is threatening to end Vegas' remarkable comeback season, and Milwaukee remains the projected favorite despite trailing Cleveland. Both the No. 2 and No. 3 seeds are in danger of elimination."
+},
+	
+	
+	
+	{
     id: "2026-12-17-evan-bye-week",
     likes: 1248,
     reposts: 237,
