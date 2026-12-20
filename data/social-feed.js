@@ -10,32 +10,22 @@ const glflSocialFeed = [
     quotePost: "2026-12-17-mercer-wildcard-preview",
     likes: 846,
     reposts: 173,
-    reporter: "Old Takes Exposed",
-    handle: "@OldTakesExposed",
-    profile: "PROFILE",
+    reporter: "All Things MKE",
+    handle: "@MustangsFan",
+	profile: "https://milwaukeerecord.com/wp-content/uploads/2020/08/mustangsuni.jpg",
     category: "leaguenews",
     time: "Dec 20, 3:00 PM",
-    text: "Julian Mercer picked Miami and Vegas to advance. Their current combined win probability is 35%. We are monitoring developments."
+    text: ".@OldTakesExposed, you monitoring this?"
 },
-{
-    id: "2026-12-20-blizzard-fan-vegas",
-    likes: 728,
-    reposts: 142,
-    reporter: "Blizzard Fan 4 Life",
-    handle: "@BlizzardNumber1Fan",
-    profile: "PROFILE",
-    category: "leaguenews",
-    time: "Dec 20, 2:59 PM",
-    text: "Imagine eliminating Tucson from playoff contention and then immediately losing to a team that finished seventh in the Power Rankings. Vegas, please don't embarrass us like this."
-},
-{
+
+	{
     id: "2026-12-20-jack-boston-reminder",
     likes: 1028,
     reposts: 216,
     reporter: "Jack Callahan",
     handle: "@JC_BeanTown",
     bureau: "Boston",
-    profile: "YOUR-JACK-CALLAHAN-PHOTO-HERE",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
     category: "leaguenews",
     time: "Dec 20, 2:58 PM",
     text: "Boston leads Vegas 112.10-97.85 and now has a 74% chance of advancing. Khalil Shakir has 29.00 points, Harold Fannin Jr. has 23.90, and Kyren Williams hasn't played yet. Apparently someone forgot to tell the defending champions about the Vegas revenge tour."
@@ -47,7 +37,7 @@ const glflSocialFeed = [
     reporter: "Cole Maddox",
     handle: "@ColeCallsIt",
     bureau: "Vegas",
-    profile: "YOUR-COLE-MADDOX-PHOTO-HERE",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
     category: "leaguenews",
     time: "Dec 20, 2:57 PM",
     text: "Chuba Hubbard has 30 points. Baker Mayfield has 9.1. Vegas cannot afford that kind of disparity from its quarterback in an elimination game. Trey McBride, Josh Downs and Blake Cashman still have opportunities to rescue this."
@@ -58,7 +48,7 @@ const glflSocialFeed = [
     reposts: 194,
     reporter: "Inferno Nation",
     handle: "@InfernoNation",
-    profile: "PROFILE",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
     category: "leaguenews",
     time: "Dec 20, 2:56 PM",
     text: "We spent fourteen weeks telling Marcus Vance that wins matter more than points. I would now like to request some additional points."
@@ -70,7 +60,7 @@ const glflSocialFeed = [
     reporter: "Jake Callahan",
     handle: "@CallahanCorner",
     bureau: "Northern Arizona",
-    profile: "YOUR-JAKE-CALLAHAN-PHOTO-HERE",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
     category: "leaguenews",
     time: "Dec 20, 2:55 PM",
     text: "Jordan Love: 51.45. Christian McCaffrey: 34.20. Northern Arizona now has a 91% chance of eliminating Miami, with Breece Hall, Nakobe Dean and Dane Belton still to play. Jason Richmond's fourteen-year wait for his first playoff victory could finally be ending."
@@ -82,34 +72,12 @@ const glflSocialFeed = [
     reporter: "Ryan Whitaker",
     handle: "@WhitakerWire",
     bureau: "Cleveland",
-    profile: "YOUR-RYAN-WHITAKER-PHOTO-HERE",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
     category: "leaguenews",
     time: "Dec 20, 2:54 PM",
     text: "Cleveland leads Milwaukee by 37.70, but the Gladiators' projected total has fallen to 143.80. With seven Mustangs yet to begin playing, Cleveland desperately needs big performances from Bo Nix and Ashton Jeanty this afternoon."
 },
-{
-    id: "2026-12-20-mustangs-fan-trotter",
-    likes: 684,
-    reposts: 126,
-    reporter: "All Things MKE",
-    handle: "@MustangsFan",
-    profile: "PROFILE",
-    category: "leaguenews",
-    time: "Dec 20, 2:53 PM",
-    text: "Jeremiah Trotter Jr. currently accounts for nearly 62% of Milwaukee's entire score, including home-field advantage. Somebody tell the offense that the playoffs started today."
-},
-{
-    id: "2026-12-20-evan-bye-week-entertainment",
-    likes: 1148,
-    reposts: 257,
-    reporter: "Evan Mercer",
-    handle: "@EvanMercer",
-    bureau: "Cedar Rapids",
-    profile: "YOUR-EVAN-MERCER-PHOTO-HERE",
-    category: "leaguenews",
-    time: "Dec 20, 2:52 PM",
-    text: "Miami has a 9% chance of winning. Vegas has a 26% chance of winning. Milwaukee has 32.75 points. Cedar Rapids has a 100% chance of advancing. I am thoroughly enjoying Wild Card Weekend."
-},
+
 {
     id: "2026-12-20-mercer-sunday-afternoon-update",
     likes: 932,
@@ -117,7 +85,7 @@ const glflSocialFeed = [
     reporter: "Julian Mercer",
     handle: "@JMercerGLFL",
     bureau: "GLFL National",
-    profile: "YOUR-JULIAN-MERCER-PHOTO-HERE",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
     category: "leaguenews",
     time: "Dec 20, 2:50 PM",
     text: "WILD CARD UPDATE: Northern Arizona is projected to eliminate Miami, Boston is threatening to end Vegas' remarkable comeback season, and Milwaukee remains the projected favorite despite trailing Cleveland. Both the No. 2 and No. 3 seeds are in danger of elimination."
@@ -2216,7 +2184,7 @@ const glflSocialFeed = [
 	id: "2026-09-24-callahan-love-golden",
 	likes: 61,
 	reposts: 9,
-	reporter: "Jake Callahan",
+    reporter: "Jake Callahan",
 	handle: "@JCallahanGLFL",
 	bureau: "Northern Arizona Bureau",
 	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
