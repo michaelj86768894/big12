@@ -4,6 +4,179 @@
 const glflSocialFeed = [
 
 
+	{
+    id: "2026-12-22-oldtakes-mercer-perfect-record",
+    quotePost: "2026-12-17-mercer-wildcard-preview",
+    likes: 3286,
+    reposts: 814,
+    reporter: "Old Takes Exposed",
+    handle: "@OldTakesExposed",
+    profile: "https://pbs.twimg.com/profile_images/1050155943881830400/w498snqr_400x400.jpg",
+    category: "leaguenews",
+    time: "Dec 22, 10:30 AM",
+    text: ""
+},
+{
+    id: "2026-12-22-mercer-accountability",
+    quotePost: "2026-12-22-gallagher-never-again",
+    likes: 2148,
+    reposts: 486,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
+    category: "leaguenews",
+    time: "Dec 22, 10:28 AM",
+    text: "I was criticized for picking against Milwaukee. I am now being criticized for picking Milwaukee. I look forward to the offseason."
+},
+{
+    id: "2026-12-22-gallagher-never-again",
+    quotePost: "2026-12-17-mercer-wildcard-preview",
+    likes: 2846,
+    reposts: 627,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 22, 10:25 AM",
+    text: "I spent weeks asking Julian Mercer to pick Milwaukee. He finally did. I would like to formally withdraw every previous request."
+},
+{
+    id: "2026-12-22-titans-fan-division-champions",
+    likes: 1648,
+    reposts: 372,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSog4n-8IUHhsRhVAAltrd-9oTpNGFjrELY-D1nTYmmBcGcNu6THvWcCo&s=10",
+    category: "leaguenews",
+    time: "Dec 22, 10:23 AM",
+    text: "Cedar Rapids spent the weekend doing absolutely nothing and somehow became the only division champion left in the playoffs. Elite efficiency."
+},
+{
+    id: "2026-12-22-evan-last-division-champion",
+    likes: 1936,
+    reposts: 428,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 22, 10:20 AM",
+    text: "The No. 2, No. 3 and No. 4 seeds have been eliminated. Cedar Rapids remains the only division champion and the only double-digit-win team in contention. A thoroughly productive bye week."
+},
+	
+{
+    id: "2026-12-22-maddox-vegas-postseason",
+    likes: 1074,
+    reposts: 216,
+    reporter: "Cole Maddox",
+    handle: "@ColeCallsIt",
+    bureau: "Vegas",
+    profile: "https://m.media-amazon.com/images/M/MV5BYTgzYzU2YWYtN2EwMi00ZTY5LWI4YzYtZjcxMTE0N2ZhMGQ5XkEyXkFqcGc@._V1_.jpg",
+    category: "leaguenews",
+    time: "Dec 22, 10:15 AM",
+    text: "Vegas overcame an 0-4 start, won a division championship and recorded the second-highest regular-season scoring total in league history. Its reward? Another first-round exit. Four consecutive playoff appearances without a win. The regular season was remarkable. The ending was painfully familiar."
+},
+{
+    id: "2026-12-22-jack-cholka-postseason-record",
+    likes: 2176,
+    reposts: 482,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
+    category: "leaguenews",
+    time: "Dec 22, 10:12 AM",
+    text: "Chris Cholka is now 4-1 in the playoffs. His 80% winning percentage is currently the best in GLFL history. Four consecutive postseason victories. Four consecutive victories over Vegas. The defending champions are still here."
+},
+{
+    id: "2026-12-22-inferno-fan-2019",
+    likes: 1248,
+    reposts: 286,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
+    category: "leaguenews",
+    time: "Dec 22, 10:10 AM",
+    text: "Ten wins. Division championship. First-round exit. Miami hasn't won a playoff game since 2019. I would like to unsubscribe from this particular franchise tradition."
+},
+{
+    id: "2026-12-22-russo-miami-season",
+    likes: 864,
+    reposts: 172,
+    reporter: "Frank Russo",
+    handle: "@RussoRemembers",
+    bureau: "Miami",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_fH3GzqWsFn3OfIYcxIS0VA8WAgieiZjEO0VMpk8T-u5wakhMS9mfylnS&s=10",
+    category: "leaguenews",
+    time: "Dec 22, 10:08 AM",
+    text: "Richard Head suffers his first career playoff defeat. A disappointing ending, certainly, but Miami went from three wins to ten in a single season. This franchise is relevant again. That should not be forgotten."
+},
+{
+    id: "2026-12-22-callahan-fourteen-years",
+    likes: 1842,
+    reposts: 416,
+    reporter: "Jake Callahan",
+    handle: "@CallahanCorner",
+    bureau: "Northern Arizona",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
+    category: "leaguenews",
+    time: "Dec 22, 10:05 AM",
+    text: "2012: Jason Richmond loses his first playoff game as Miami GM. 2025: Another playoff defeat with Northern Arizona. 2026: Richmond earns his first career postseason victory AGAINST Miami. Fourteen years in the making. THE WRANGLERS ARE GOING TO THE SEMIFINALS."
+},
+{
+    id: "2026-12-22-mustangs-fan-monday-night",
+    likes: 1984,
+    reposts: 437,
+    reporter: "All Things MKE",
+    handle: "@MustangsFan",
+	profile: "https://milwaukeerecord.com/wp-content/uploads/2020/08/mustangsuni.jpg",
+    category: "leaguenews",
+    time: "Dec 22, 10:03 AM",
+    text: "10% chance to win entering Monday. 54% at halftime. 0% at the final whistle. Kenneth Walker gave us hope, which in retrospect was probably the cruelest part of the entire evening."
+},
+{
+    id: "2026-12-22-gallagher-milwaukee-eliminated",
+    likes: 1476,
+    reposts: 318,
+    reporter: "Tommy Gallagher",
+    handle: "@TommyOnTheMustangs",
+    bureau: "Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category: "leaguenews",
+    time: "Dec 22, 10:00 AM",
+    text: "Kenneth Walker III scored 35.80 points. Milwaukee still lost by 6.20. Jared Goff, CeeDee Lamb and Chris Godwin combined for 21.35. You cannot ask one running back to rescue an entire season."
+},
+{
+    id: "2026-12-22-whitaker-cleveland-breakthrough",
+    likes: 1864,
+    reposts: 392,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "leaguenews",
+    time: "Dec 22, 9:57 AM",
+    text: "Cleveland's last three opponents: Miami, Tucson and Milwaukee. Three victories. A playoff berth secured, the highest-scoring team in history eliminated from contention, and now the No. 4 seed eliminated. Josh Thurmer has his first playoff win. The Gladiators are not finished."
+},
+{
+    id: "2026-12-22-calloway-wildcard-recap",
+    likes: 2648,
+    reposts: 586,
+    reporter: "Ethan Calloway",
+    handle: "@ECallowayGLFL",
+    bureau: "GLFL National",
+	profile: "https://wsvn.com/wp-content/uploads/sites/2/2019/01/ETHAN-CALLOWAY_506.png",
+    category: "article",
+    time: "Dec 22, 9:55 AM",
+    text: "Three road victories. Two first-time postseason winners. One defending champion still standing. Miami, Vegas and Milwaukee are eliminated as Cleveland, Boston and Northern Arizona advance. The complete GLFL Wild Card Weekend recap is here.",
+    link: "../pages/Weekly/WeeklyRecap/2026-12-22-WildCard-Recap.html",
+    linkText: "Read the Wild Card Weekend Recap"
+},
+	
+	
+	
 	
 {
     id: "2026-12-20-oldtakes-wildcard-watch",
@@ -85,7 +258,7 @@ const glflSocialFeed = [
     reporter: "Julian Mercer",
     handle: "@JMercerGLFL",
     bureau: "GLFL National",
-    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
     category: "leaguenews",
     time: "Dec 20, 2:50 PM",
     text: "WILD CARD UPDATE: Northern Arizona is projected to eliminate Miami, Boston is threatening to end Vegas' remarkable comeback season, and Milwaukee remains the projected favorite despite trailing Cleveland. Both the No. 2 and No. 3 seeds are in danger of elimination."
@@ -230,7 +403,7 @@ const glflSocialFeed = [
     reporter: "Julian Mercer",
     handle: "@JMercerGLFL",
     bureau: "GLFL National",
-    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
     category: "article",
     time: "Dec 17, 1:25 PM",
     text: "Seven teams. Six games. One champion. An Erie Division rivalry, the defending champions against the league's hottest contender, and a former Miami GM searching for his first playoff victory against the Inferno. The 2026 GLFL Wild Card Preview is here.",
@@ -905,7 +1078,7 @@ const glflSocialFeed = [
     reporter: "Julian Mercer",
     handle: "@JMercerGLFL",
     bureau: "GLFL National",
-    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
     category: "article",
     time: "Dec 10, 9:15 AM",
     text: "To my friends in Milwaukee: Every streak eventually ends. I recognize that this statement also applies to my employment if I keep getting these predictions wrong."
@@ -1013,7 +1186,7 @@ const glflSocialFeed = [
     reporter: "Julian Mercer",
     handle: "@JMercerGLFL",
     bureau: "GLFL National",
-    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
     category: "article",
     time: "Dec 10, 9:00 AM",
     text: "Five teams. Three playoff spots. One undecided division championship. The highest-scoring team in GLFL history could miss the playoffs. Records, milestones, MVP, GM of the Year and one final weekend of regular-season football. The Week 14 Preview is here. Enjoy the chaos. #GLFL",
@@ -1361,7 +1534,7 @@ const glflSocialFeed = [
     reporter: "Julian Mercer",
     handle: "@JMercerGLFL",
     bureau: "GLFL National",
-    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
     category: "leaguenews",
     time: "Dec 3, 6:12 PM",
     text: "Tommy, you're playing a 4-8 team and favored by 55 points. Please don't make this weird."
@@ -1473,7 +1646,7 @@ const glflSocialFeed = [
     reporter: "Julian Mercer",
     handle: "@JMercerGLFL",
     bureau: "GLFL National",
-    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+	profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
     category: "article",
     time: "Dec 3, 1:00 PM",
     text: "Two weeks. Four playoff spots. Three division championships. Three teams chasing the single-season scoring record. Two GM career milestones. And a Tucson-Chicago matchup that could define both franchises' seasons. December football has arrived. Oh, and Milwaukee fans: you'll like my pick this week. #GLFL",
