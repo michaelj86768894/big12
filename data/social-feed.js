@@ -4,6 +4,145 @@
 const glflSocialFeed = [
 
 
+{
+    id: "2026-12-24-oldtakes-christmas-gift",
+    quotePost: "2026-12-24-mercer-divisional-preview",
+    likes: 2874,
+    reposts: 684,
+    reporter: "Old Takes Exposed",
+    handle: "@OldTakesExposed",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 24, 3:20 PM",
+    text: "Julian Mercer went 0-3 last weekend and has once again selected every home team to advance. Christmas came early for this account."
+},
+{
+    id: "2026-12-24-mustangs-fan-christmas",
+    likes: 1426,
+    reposts: 318,
+    reporter: "All Things MKE",
+    handle: "@MustangsFan",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 24, 3:18 PM",
+    text: "First Christmas in a while where I can watch football without checking my fantasy lineup every seven seconds. I hate it."
+},
+{
+    id: "2026-12-24-blizzard-fan-christmas",
+    likes: 1846,
+    reposts: 392,
+    reporter: "Blizzard Fan 4 Life",
+    handle: "@BlizzardNumber1Fan",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 24, 3:16 PM",
+    text: "Asked Santa for a playoff berth. Apparently 2,860.80 points wasn't enough to get on the nice list. Merry Christmas to everyone except the GLFL scheduling department."
+},
+{
+    id: "2026-12-24-jake-three-in-five",
+    likes: 1482,
+    reposts: 326,
+    reporter: "Jake Callahan",
+    handle: "@CallahanCorner",
+    bureau: "Northern Arizona",
+    profile: "YOUR-JAKE-CALLAHAN-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 24, 3:14 PM",
+    text: "Northern Arizona can reach its third championship game in five seasons this weekend. We beat Boston by 65.75 points three weeks ago. Respect the defending champions, absolutely. Fear them? Absolutely not."
+},
+{
+    id: "2026-12-24-jack-december-record",
+    likes: 1764,
+    reposts: 384,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+    profile: "YOUR-JACK-CALLAHAN-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 24, 3:12 PM",
+    text: "Chris Cholka has four career playoff victories. The other three remaining general managers have two combined. Boston has not lost a postseason game since 2024. Regular-season results are interesting. December results are considerably more relevant."
+},
+{
+    id: "2026-12-24-whitaker-cleveland-history",
+    likes: 1386,
+    reposts: 294,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+    profile: "YOUR-RYAN-WHITAKER-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 24, 3:10 PM",
+    text: "Cleveland has reached two championship games but has never won multiple games in a single postseason. A victory over Cedar Rapids would accomplish both. Josh Thurmer has an opportunity to take this franchise somewhere it has never been."
+},
+{
+    id: "2026-12-24-titans-fan-please-stop",
+    quotePost: "2026-12-24-mercer-evan-response",
+    likes: 1684,
+    reposts: 382,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "PROFILE",
+    category: "leaguenews",
+    time: "Dec 24, 3:08 PM",
+    text: "We spent the entire season demanding respect from GLFL Network. Julian finally gives it to us immediately after going 0-3. This feels like a targeted attack."
+},
+{
+    id: "2026-12-24-mercer-evan-response",
+    quotePost: "2026-12-24-evan-prediction-panic",
+    likes: 2148,
+    reposts: 486,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "YOUR-JULIAN-MERCER-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 24, 3:06 PM",
+    text: "For fourteen weeks, Cedar Rapids supporters requested greater recognition from this network. I have selected the Titans to reach the championship game. Apparently this is also unacceptable. Merry Christmas, Evan."
+},
+{
+    id: "2026-12-24-evan-prediction-panic",
+    quotePost: "2026-12-24-mercer-divisional-preview",
+    likes: 2648,
+    reposts: 612,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "YOUR-EVAN-MERCER-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 24, 3:04 PM",
+    text: "Julian Mercer has picked Cedar Rapids to win. Julian Mercer went 0-3 last weekend. I would like to request an immediate correction to this article."
+},
+{
+    id: "2026-12-24-mercer-home-field",
+    likes: 862,
+    reposts: 194,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "YOUR-JULIAN-MERCER-PHOTO-HERE",
+    category: "leaguenews",
+    time: "Dec 24, 3:02 PM",
+    text: "Interesting detail in this weekend's projections: Cedar Rapids is favored by just 0.7 points before home-field advantage. Northern Arizona is actually projected to outscore Boston's starting lineup by 2.3. Those five bonus points could determine both championship participants."
+},
+{
+    id: "2026-12-24-mercer-divisional-preview",
+    likes: 2186,
+    reposts: 492,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "YOUR-JULIAN-MERCER-PHOTO-HERE",
+    category: "article",
+    time: "Dec 24, 3:00 PM",
+    text: "Four teams. Two tickets to Inglewood. Three general managers seeking their first championship game appearance and one defending champion. The GLFL Divisional Round preview is here. Merry Christmas from GLFL Network.",
+    link: "../pages/Weekly/WeeklyPreview/2026-12-24-Divisional-Preview.html",
+    linkText: "Read the Divisional Round Preview"
+},
+	
+	
+	
+	
+	
 	{
     id: "2026-12-22-oldtakes-mercer-perfect-record",
     quotePost: "2026-12-17-mercer-wildcard-preview",
