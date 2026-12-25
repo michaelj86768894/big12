@@ -5,6 +5,71 @@ const glflSocialFeed = [
 
 
 {
+    id: "2026-12-25-oldtakes-christmas-morning",
+    quotePost: "2026-12-24-mercer-divisional-preview",
+    likes: 2846,
+    reposts: 642,
+    reporter: "Old Takes Exposed",
+    handle: "@OldTakesExposed",
+    profile: "https://pbs.twimg.com/profile_images/1050155943881830400/w498snqr_400x400.jpg",
+    category: "leaguenews",
+    time: "Dec 25, 9:35 AM",
+    text: "Yes, we are keeping an eye on this. No need to tag us anymore."
+},
+{
+    id: "2026-12-25-titans-fan-receipts",
+    quotePost: "2026-12-24-evan-prediction-panic",
+    likes: 1872,
+    reposts: 426,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSog4n-8IUHhsRhVAAltrd-9oTpNGFjrELY-D1nTYmmBcGcNu6THvWcCo&s=10",
+    category: "leaguenews",
+    time: "Dec 25, 9:30 AM",
+    text: "Evan tried to warn us. We have the receipts."
+},
+{
+    id: "2026-12-25-mercer-christmas-defense",
+    quotePost: "2026-12-25-evan-christmas-meltdown",
+    likes: 1648,
+    reposts: 382,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
+    category: "leaguenews",
+    time: "Dec 25, 9:25 AM",
+    text: "There are eight Cedar Rapids players yet to play so please stop tweeting me and enjoy Christmas with your families."
+},
+{
+    id: "2026-12-25-evan-christmas-meltdown",
+    quotePost: "2026-12-24-mercer-divisional-preview",
+    likes: 3248,
+    reposts: 786,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 25, 9:20 AM",
+    text: "ELEVEN WINS. EIGHT YEARS WAITING FOR A PLAYOFF VICTORY. TWO WEEKS TO PREPARE. And Julian Mercer needed ONE DAY to ruin Christmas. I specifically requested that he change his prediction."
+},
+{
+    id: "2026-12-25-whitaker-christmas-update",
+    likes: 986,
+    reposts: 218,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "leaguenews",
+    time: "Dec 25, 9:15 AM",
+    text: "Christmas morning update: Cleveland now holds a 58% probability of advancing to Lakefront Bowl XIV. Cedar Rapids leads 19.70-16.70, but the Gladiators have nine players remaining compared to the Titans' eight. A promising start for Cleveland."
+},
+	
+	
+	
+	{
     id: "2026-12-24-jake-three-in-five",
     likes: 1482,
     reposts: 326,
