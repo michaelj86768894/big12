@@ -5,6 +5,143 @@ const glflSocialFeed = [
 
 
 {
+    id: "2026-12-29-mercer-one-win-response",
+    likes: 1482,
+    reposts: 286,
+    reporter: "Julian Mercer",
+    handle: "@JMercerGLFL",
+    bureau: "GLFL National",
+    profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
+    category: "leaguenews",
+    time: "Dec 29, 9:23 AM",
+    text: "I correctly identified one of the two championship participants. I will be focusing exclusively on that accomplishment this morning."
+},
+{
+    id: "2026-12-29-titans-fan-offseason",
+    likes: 1846,
+    reposts: 382,
+    reporter: "Titans Till I Die",
+    handle: "@TitansTillIDie",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSog4n-8IUHhsRhVAAltrd-9oTpNGFjrELY-D1nTYmmBcGcNu6THvWcCo&s=10",
+    category: "leaguenews",
+    time: "Dec 29, 9:17 AM",
+    text: "Eleven wins. Division champions. GM of the Year. First-round bye. Two weeks to prepare. Tommy Tremble: negative 0.1 points. See you all in August."
+},
+{
+    id: "2026-12-29-vance-vacation",
+    quotePost: "2026-12-29-evan-season-over",
+    likes: 3248,
+    reposts: 786,
+    reporter: "Marcus Vance",
+    handle: "@MVanceGLFL",
+    bureau: "GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category: "leaguenews",
+    time: "Dec 29, 9:15 AM",
+    text: "I am on vacation, Evan."
+},
+{
+    id: "2026-12-29-evan-season-over",
+    likes: 2864,
+    reposts: 624,
+    reporter: "Evan Mercer",
+    handle: "@EvanMercer",
+    bureau: "Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category: "leaguenews",
+    time: "Dec 29, 9:13 AM",
+    text: "Brock Purdy, Nico Collins, DeVonta Smith and Tommy Tremble combined for 27.30 points. Twenty-seven. I spent four months arguing about Power Rankings for this. Marcus Vance, please do not contact me."
+},
+{
+    id: "2026-12-29-jake-naz-eliminated",
+    likes: 986,
+    reposts: 218,
+    reporter: "Jake Callahan",
+    handle: "@CallahanCorner",
+    bureau: "Northern Arizona",
+	profile: "https://static.wikia.nocookie.net/casualty/images/5/50/Jacob_Masters_promo_2023.png/revision/latest?cb=20230818191339",
+    category: "leaguenews",
+    time: "Dec 29, 9:11 AM",
+    text: "Boston ends Northern Arizona's season for the second consecutive year. A disappointing finish, but Jason Richmond earned his first career playoff victory and took the seventh seed to the final four. Plenty to build on in 2027."
+},
+{
+    id: "2026-12-29-jack-five-straight",
+    likes: 2386,
+    reposts: 542,
+    reporter: "Jack Callahan",
+    handle: "@JC_BeanTown",
+    bureau: "Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
+    category: "leaguenews",
+    time: "Dec 29, 9:09 AM",
+    text: "Five consecutive playoff victories. Back-to-back conference championships. Chris Cholka is now 5-1 in the postseason. One more win and we can start having a very different conversation about the Boston Brawlers."
+},
+{
+    id: "2026-12-29-whitaker-cleveland-history",
+    likes: 2648,
+    reposts: 612,
+    reporter: "Ryan Whitaker",
+    handle: "@WhitakerWire",
+    bureau: "Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category: "leaguenews",
+    time: "Dec 29, 9:07 AM",
+    text: "For the first time in franchise history, Cleveland has won multiple games in a single postseason. Milwaukee eliminated. Cedar Rapids eliminated. The Gladiators are returning to the championship game for the first time in a decade."
+},
+{
+    id: "2026-12-29-calloway-scoring-drought",
+    likes: 1486,
+    reposts: 326,
+    reporter: "Ethan Calloway",
+    handle: "@ECallowayGLFL",
+    bureau: "GLFL National",
+	profile: "https://wsvn.com/wp-content/uploads/sites/2/2019/01/ETHAN-CALLOWAY_506.png",
+    category: "leaguenews",
+    time: "Dec 29, 9:05 AM",
+    text: "Regular-season scoring average: 185.2. Wild Card Round: 160.9. Divisional Round: 153.3. Cleveland is the only team to exceed the regular-season league average in the entire postseason. Still waiting for our first 200-point playoff performance."
+},
+{
+    id: "2026-12-29-boston-conference-champions",
+    likes: 3248,
+    reposts: 846,
+    reporter: "Boston Brawlers",
+    handle: "@BostonBrawlersGLFL",
+    profile: "images/Boston.png",
+    category: "leaguenews",
+    time: "Dec 29, 9:03 AM",
+    text: "BACK TO DEFEND THE CROWN. 2026 Conference Champions. See you in Inglewood. #UnfinishedBusiness #LakefrontBowlXIV",
+	image: "images/WeeklyImages/BostonBrawlersDefendCrown.png"
+},
+{
+    id: "2026-12-29-cleveland-conference-champions",
+    likes: 3486,
+    reposts: 924,
+    reporter: "Cleveland Gladiators",
+    handle: "@GladiatorsGLFL",
+    profile: "images/Cleveland.png",
+    category: "leaguenews",
+    time: "Dec 29, 9:02 AM",
+    text: "TEN YEARS IN THE MAKING. 2026 Conference Champions. The Cleveland Gladiators are headed to Lakefront Bowl XIV. #GladiatorNation #OneMore",
+	image: "images/WeeklyImages/ClevelandGladiatorsChampionshipCelebration.png"
+},
+{
+    id: "2026-12-29-calloway-divisional-recap",
+    likes: 2486,
+    reposts: 586,
+    reporter: "Ethan Calloway",
+    handle: "@ECallowayGLFL",
+    bureau: "GLFL National",
+	profile: "https://wsvn.com/wp-content/uploads/sites/2/2019/01/ETHAN-CALLOWAY_506.png",
+    category: "article",
+    time: "Dec 29, 9:00 AM",
+    text: "Cleveland makes franchise history. Boston continues its championship defense. Cedar Rapids and Northern Arizona head into the offseason. The Divisional Round recap is here, and Lakefront Bowl XIV is officially set.",
+    link: "../pages/Weekly/WeeklyRecap/2026-12-29-Divisional-Recap.html",
+    linkText: "Read the Divisional Round Recap"
+},
+	
+	
+	
+	{
     id: "2026-12-25-oldtakes-christmas-morning",
     quotePost: "2026-12-24-mercer-divisional-preview",
     likes: 2846,
