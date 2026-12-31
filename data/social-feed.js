@@ -5,7 +5,22 @@ const glflSocialFeed = [
 
 
 
-{
+	{
+	id: "2026-09-15-glfl-lakefront-bowl-2026",
+	likes: 860,
+	reposts: 90,
+	accountType: "league",
+	profile: "images/Logo.png",
+	reporter: "GLFL",
+	handle: "@GLFL",
+	bureau: "League Office",
+	category: "leaguenews",
+	time: "Sep 15, 10:18 AM",
+	text: "It all comes down to this. Tune in at 7:15pm CST to catch the the first game of the 2026 #LakefrontBowl #UnfinishedBusiness #GladiatorNation",
+	image: "images/WeeklyImages/Lakefront-Bowl-2026-Showdown.png"
+},
+	
+	{
     id:"2026-12-31-mercer-final-defense",
     quotePost:"2026-12-31-oldtakes-championship",
     likes:1432,
