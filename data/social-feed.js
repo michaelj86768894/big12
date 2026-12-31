@@ -4,7 +4,202 @@
 const glflSocialFeed = [
 
 
+
 {
+    id:"2026-12-31-mercer-final-defense",
+    quotePost:"2026-12-31-oldtakes-championship",
+    likes:1432,
+    reposts:318,
+    reporter:"Julian Mercer",
+    handle:"@JMercerGLFL",
+    bureau:"GLFL National",
+    profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
+    category:"leaguenews",
+    time:"Dec 31, 1:48 PM",
+    text:"I would like to thank everyone for their continued support throughout what has apparently become a season-long performance review. Happy New Year."
+},
+{
+    id:"2026-12-31-callahan-mercer-curse",
+    quotePost:"2026-12-31-mercer-lakefront-bowl-preview",
+    likes:1627,
+    reposts:402,
+    reporter:"Jack Callahan",
+    handle:"@JC_BeanTown",
+    bureau:"Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
+    category:"leaguenews",
+    time:"Dec 31, 1:42 PM",
+    text:"I was feeling extremely confident about Boston's chances until I reached the final paragraph of Julian's article."
+},
+{
+    id:"2026-12-31-whitaker-actual-game",
+    likes:1854,
+    reposts:386,
+    reporter:"Ryan Whitaker",
+    handle:"@WhitakerWire",
+    bureau:"Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category:"leaguenews",
+    time:"Dec 31, 1:35 PM",
+    text:"There are approximately 2,000 words being written about Chris Cholka's legacy and whether he is Eli Manning. Just a reminder that Cleveland is actually favored to win this football game."
+},
+{
+    id:"2026-12-31-deluca-colvin-defense",
+    likes:1529,
+    reposts:342,
+    reporter:"Tony DeLuca",
+    handle:"@TonyTakes",
+    bureau:"Brooklyn",
+	profile: "https://www.retireguide.com/wp-content/uploads/anthony_deluca-scaled.jpg",
+    category:"leaguenews",
+    time:"Dec 31, 1:32 PM",
+    text:"Cory Colvin has two championships, four division titles and two GM of the Year awards. Unfortunately, I have been advised by my employer not to bring up his most recent season during this discussion."
+},
+{
+    id:"2026-12-31-bennett-winning-percentage",
+    likes:984,
+    reposts:196,
+    reporter:"Sarah Bennett",
+    handle:"@SBennettStats",
+    bureau:"Los Angeles",
+	profile: "https://hokiesports.com/imgproxy/7YSS24G0tvfpJ2KDgJ628aQcktjIhgzbMr0oqggwuLo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjUvMTAvMDIvcklMeTJ4Wnh5QjkySlNtbXdhQ1FNeUlyVHYyeHBZNzVZbFh5dEtoZy5wbmc.png",
+    category:"leaguenews",
+    time:"Dec 31, 1:30 PM",
+    text:"Liz Bautch has 101 career victories, a 60.1% winning percentage, four division championships and a GM of the Year award. If we are going to have a greatest GM discussion, I would appreciate the inclusion of more than one statistical category."
+},
+{
+    id: "2026-12-31-inferno-fan-2019",
+	quotePost: "2026-12-31-russo-cody-reminder",
+    likes: 12,
+    reposts: 1,
+    reporter: "Inferno Nation",
+    handle: "@InfernoNation",
+    profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFSISxpCx4zPR2sspVCrcW8AheYHNr6Xm7CRL0Gnx9vRqnF5iuzadm0M&s=10",
+    category: "leaguenews",
+    time: "Dec 31, 1:30 PM",
+    text: "NGL can we see what Cody Coppersmith is up to these days?"
+},
+	{
+    id:"2026-12-31-russo-cody-reminder",
+    likes:1073,
+    reposts:241,
+    reporter:"Frank Russo",
+    handle:"@RussoRemembers",
+    bureau:"Miami",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_fH3GzqWsFn3OfIYcxIS0VA8WAgieiZjEO0VMpk8T-u5wakhMS9mfylnS&s=10",
+    category:"leaguenews",
+    time:"Dec 31, 1:28 PM",
+    text:"Cody Coppersmith won consecutive championships, earned GM of the Year and finished with a 56.8% career winning percentage in six seasons. Chris Cholka is chasing history. Let's not forget who made that history."
+},
+{
+    id:"2026-12-31-ramirez-mason-resume",
+    likes:1328,
+    reposts:285,
+    reporter:"Alex Ramirez",
+    handle:"@RamirezReports",
+    bureau:"Tucson",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ThH3PAkEHFaDfZNXIZEnmO11Wnv51V_Ql96Moino6w&s=10",
+    category:"leaguenews",
+    time:"Dec 31, 1:26 PM",
+    text:"Two championships. Three conference championships. Four playoff appearances. A GM of the Year award. Six seasons. Mason Bautch already has the resume some of you are hoping Chris Cholka will have next week."
+},
+{
+    id:"2026-12-31-gallagher-eli-manning",
+    quotePost:"2026-12-31-callahan-goat-debate",
+    likes:1974,
+    reposts:467,
+    reporter:"Tommy Gallagher",
+    handle:"@TommyOnTheMustangs",
+    bureau:"Milwaukee",
+	profile: "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmiamiredhawks.com%2Fimages%2F2023%2F7%2F12%2FD0000OqGhF6sWLls_Gallagher__yQwR2.jpg&width=1600&type=jpeg",
+    category:"leaguenews",
+    time:"Dec 31, 1:24 PM",
+    text:"Chris Cholka is the Eli Manning of the GLFL. Nobody is questioning the championships. But don't start putting him ahead of Peyton just because he knows how to win in January. Seven division titles. Eleven playoff appearances. Three GM of the Year awards. 123 wins."
+},
+{
+    id:"2026-12-31-callahan-goat-debate",
+    quotePost:"2026-12-31-mercer-lakefront-bowl-preview",
+    likes:1684,
+    reposts:398,
+    reporter:"Jack Callahan",
+    handle:"@JC_BeanTown",
+    bureau:"Boston",
+	profile: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPuuzqmEUdWwJ7k9jPRG07TfrBAA7aVRSWYO-l2KmmjNmjsay0LWtVYT8&s=10",
+    category:"leaguenews",
+    time:"Dec 31, 1:22 PM",
+    text:"If Chris Cholka wins Lakefront Bowl XIV, he will have as many championships as Mike Bautch in half as many seasons. At what point do we stop treating him as a newcomer and start saying he's one of the greatest GMs ever?"
+},
+{
+    id:"2026-12-31-vance-offseason-warning",
+    quotePost:"2026-12-31-evan-vance-return",
+    likes:1264,
+    reposts:291,
+    reporter:"Marcus Vance",
+    handle:"@MVanceGLFL",
+    bureau:"GLFL National",
+	profile: "https://media.licdn.com/dms/image/v2/C5603AQHcjqEpK42xsw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1650556469168?e=2147483647&v=beta&t=oSFxCv0_BGxoMpGkB8PRyC0l9I00vSdsskJa5nLarno",
+    category:"leaguenews",
+    time:"Dec 31, 1:20 PM",
+    text:"I agreed to submit one championship prediction. I did not agree to defend my Power Rankings, rank every general manager in league history or attend a Cedar Rapids grievance hearing. My vacation resumes immediately."
+},
+{
+    id:"2026-12-31-evan-vance-return",
+    likes:1397,
+    reposts:312,
+    reporter:"Evan Mercer",
+    handle:"@EvanMercer",
+    bureau:"Cedar Rapids",
+    profile: "https://res.cloudinary.com/dp5nzokay/image/fetch/q_95,c_fill,g_face,w_810,h_656,f_auto/https://cdn.tymbrel.com/site/2856/images/directory/6UGN/employees/dr-evan-mercer.jpg",
+    category:"leaguenews",
+    time:"Dec 31, 1:18 PM",
+    text:"Marcus Vance has returned from vacation to pick the sixth-ranked team over the seventh-ranked team in a championship game featuring neither of his top five teams. Outstanding work."
+},
+{
+    id:"2026-12-31-whitaker-former-champions",
+    likes:875,
+    reposts:183,
+    reporter:"Ryan Whitaker",
+    handle:"@WhitakerWire",
+    bureau:"Cleveland",
+	profile: "https://media.licdn.com/dms/image/v2/C4E03AQFuCmqq3v_OoA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1660606008418?e=2147483647&v=beta&t=n1xu8Eme0G9ABgJ5SWgvuvtf8T_-QkXNiY1QccLPNyY",
+    category:"leaguenews",
+    time:"Dec 31, 1:16 PM",
+    text:"An overlooked Lakefront Bowl subplot: Kyle Monangai and Dallas Goedert won a championship with Boston last season. Both were traded to Cleveland in October. They now have an opportunity to win consecutive championships with different franchises."
+},
+{
+    id:"2026-12-31-calloway-expert-panel",
+    quotePost:"2026-12-31-mercer-lakefront-bowl-preview",
+    likes:938,
+    reposts:204,
+    reporter:"Ethan Calloway",
+    handle:"@ECallowayGLFL",
+    bureau:"GLFL National",
+	profile: "https://wsvn.com/wp-content/uploads/sites/2/2019/01/ETHAN-CALLOWAY_506.png",
+    category:"leaguenews",
+    time:"Dec 31, 1:14 PM",
+    text:"The GLFL Network expert panel is officially split 8-7 in favor of Cleveland. The five-point home-field advantage is the difference in ESPN's projections. After everything this season has given us, a championship decided by a handful of points would feel appropriate."
+},
+{
+    id:"2026-12-31-mercer-lakefront-bowl-preview",
+    likes:2318,
+    reposts:684,
+    reporter:"Julian Mercer",
+    handle:"@JMercerGLFL",
+    bureau:"GLFL National",
+    profile: "https://media.licdn.com/dms/image/v2/D4D03AQGxhoA9_zoUNw/profile-displayphoto-shrink_200_200/B4DZUkOV4THkAY-/0/1740069494990?e=2147483647&v=beta&t=q_heJ5VNIld-hSOf6N1RkRMznG1v9WfeINPmWUzkKYA",
+    category:"article",
+    time:"Dec 31, 1:10 PM",
+    text:"One franchise chasing its first championship. Another chasing consecutive titles. Fifteen expert predictions, a debate over Chris Cholka's place in league history and one final pick from yours truly. The Lakefront Bowl XIV preview is here. Happy New Year, GLFL.",
+    link:"../pages/Weekly/WeeklyPreview/2026-12-31-Lakefront-Bowl-XIV-Preview.html",
+    linkText:"Read the Lakefront Bowl XIV Preview"
+},
+
+	
+	
+	
+	
+	
+	{
     id: "2026-12-29-mercer-one-win-response",
     likes: 1482,
     reposts: 286,
